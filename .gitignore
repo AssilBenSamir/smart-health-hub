@@ -1,0 +1,37 @@
+# Backend is handled by backend/.gitignore
+# Just add frontend and general stuff here
+
+# Frontend (Angular)
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Python AI Service
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/venv/
+ai-service/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# AI Module
+ai/env/
+ai/__pycache__/
+ai/*.pyc
+ai/.env
+ai/models/*.pt
+ai/models/*.bin
+ai/data/raw/
+
+ai/venv/
+ai/smart_health_ai.egg-info/
+ai/*.egg-info/
