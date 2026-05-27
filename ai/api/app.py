@@ -8,6 +8,9 @@ from flask import Flask, request, jsonify
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 from langdetect import detect, LangDetectException
 
+from flask_cors import CORS
+
+
 BASE_DIR      = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH    = os.path.join(BASE_DIR, '..', 'models', 'xlm_roberta_final')
 LABEL_MAPPING = os.path.join(BASE_DIR, '..', 'data', 'label_mapping.json')
@@ -280,6 +283,7 @@ def predict_specialty(symptoms: str) -> dict:
         'inference_ms'     : inference_ms
     }
 
+CORS(app, origins=["http://localhost:4200"])
 
 @app.route('/predict', methods=['POST'])
 def predict():

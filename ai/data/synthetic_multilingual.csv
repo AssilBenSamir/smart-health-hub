@@ -1,0 +1,719 @@
+text,specialty,source,language
+j'ai une douleur intense dans la poitrine qui irradie vers le bras gauche,Cardiologie,synthetic,fr
+je ressens des palpitations cardiaques depuis plusieurs jours,Cardiologie,synthetic,fr
+mon coeur bat très vite sans raison apparente,Cardiologie,synthetic,fr
+j'ai une douleur thoracique avec essoufflement,Cardiologie,synthetic,fr
+je me sens essoufflé même au repos,Cardiologie,synthetic,fr
+j'ai des vertiges et mon coeur bat de façon irrégulière,Cardiologie,synthetic,fr
+j'ai eu un malaise avec douleur dans la poitrine,Cardiologie,synthetic,fr
+mes jambes sont gonflées et j'ai du mal à respirer la nuit,Cardiologie,synthetic,fr
+je ressens une pression forte sur la poitrine comme un poids,Cardiologie,synthetic,fr
+mon coeur s'emballe quand je monte les escaliers,Cardiologie,synthetic,fr
+j'ai une douleur derrière le sternum qui dure plusieurs minutes,Cardiologie,synthetic,fr
+je souffre d'hypertension artérielle mal contrôlée,Cardiologie,synthetic,fr
+j'ai des épisodes de tachycardie qui durent plusieurs heures,Cardiologie,synthetic,fr
+j'ai perdu connaissance brièvement avec douleur thoracique avant,Cardiologie,synthetic,fr
+je ressens une douleur qui part de la poitrine vers la mâchoire,Cardiologie,synthetic,fr
+j'ai des palpitations la nuit qui me réveillent,Cardiologie,synthetic,fr
+mon médecin a détecté un souffle au coeur,Cardiologie,synthetic,fr
+j'ai une douleur thoracique qui s'aggrave à l'effort,Cardiologie,synthetic,fr
+je souffre d'insuffisance cardiaque et je suis très fatigué,Cardiologie,synthetic,fr
+j'ai des douleurs dans la poitrine avec sueurs froides,Cardiologie,synthetic,fr
+mon coeur bat trop lentement et je me sens faible,Cardiologie,synthetic,fr
+j'ai une fibrillation auriculaire diagnostiquée récemment,Cardiologie,synthetic,fr
+je ressens des douleurs au niveau du coeur après les repas,Cardiologie,synthetic,fr
+j'ai eu un infarctus il y a deux semaines et je récupère,Cardiologie,synthetic,fr
+ma tension artérielle est très élevée avec maux de tête,Cardiologie,synthetic,fr
+j'ai des douleurs thoraciques nocturnes très intenses,Cardiologie,synthetic,fr
+mon coeur s'arrête quelques secondes puis reprend,Cardiologie,synthetic,fr
+j'ai une angine de poitrine avec douleur à l'effort,Cardiologie,synthetic,fr
+je souffre de varices et de problèmes circulatoires graves,Cardiologie,synthetic,fr
+j'ai une douleur qui descend dans le bras droit avec essoufflement,Cardiologie,synthetic,fr
+je me sens étourdi avec battements irréguliers du coeur,Cardiologie,synthetic,fr
+j'ai une cardiopathie congénitale et je suis essoufflé,Cardiologie,synthetic,fr
+mon coeur bat très fort quand je suis stressé,Cardiologie,synthetic,fr
+j'ai une douleur thoracique avec nausées et vomissements,Cardiologie,synthetic,fr
+je souffre d'arythmie cardiaque depuis plusieurs mois,Cardiologie,synthetic,fr
+j'ai une tension très basse avec vertiges et fatigue,Cardiologie,synthetic,fr
+je ressens une oppression dans la poitrine quand je marche,Cardiologie,synthetic,fr
+j'ai des oedèmes aux chevilles avec essoufflement la nuit,Cardiologie,synthetic,fr
+mon coeur bat à plus de 150 battements par minute,Cardiologie,synthetic,fr
+j'ai une douleur thoracique qui dure depuis ce matin,Cardiologie,synthetic,fr
+أعاني من ألم شديد في الصدر يمتد إلى الذراع الأيسر,Cardiologie,synthetic,ar
+أشعر بخفقان في القلب منذ عدة أيام,Cardiologie,synthetic,ar
+قلبي يدق بسرعة كبيرة بدون سبب واضح,Cardiologie,synthetic,ar
+لدي ألم في الصدر مع ضيق في التنفس,Cardiologie,synthetic,ar
+أشعر بضيق في التنفس حتى عند الراحة,Cardiologie,synthetic,ar
+أعاني من دوار مع ضربات قلب غير منتظمة,Cardiologie,synthetic,ar
+أُصبت بإغماء مع ألم في الصدر,Cardiologie,synthetic,ar
+ساقاي منتفختان وأجد صعوبة في التنفس ليلاً,Cardiologie,synthetic,ar
+أشعر بضغط شديد على الصدر كأن شيئاً ثقيلاً يجلس عليه,Cardiologie,synthetic,ar
+قلبي يتسارع عند صعود الدرج,Cardiologie,synthetic,ar
+أعاني من ألم خلف القص يستمر عدة دقائق,Cardiologie,synthetic,ar
+أعاني من ارتفاع في ضغط الدم لا يُسيطر عليه,Cardiologie,synthetic,ar
+أعاني من نوبات تسارع في القلب تستمر ساعات,Cardiologie,synthetic,ar
+فقدت وعيي لفترة قصيرة مع ألم في الصدر قبلها,Cardiologie,synthetic,ar
+أشعر بألم ينتقل من الصدر إلى الفك,Cardiologie,synthetic,ar
+أعاني من خفقان ليلي يوقظني من النوم,Cardiologie,synthetic,ar
+اكتشف طبيبي نفخة قلبية,Cardiologie,synthetic,ar
+ألم الصدر يزداد عند بذل الجهد,Cardiologie,synthetic,ar
+أعاني من قصور في القلب وأشعر بإرهاق شديد,Cardiologie,synthetic,ar
+لدي آلام في الصدر مع تعرق بارد,Cardiologie,synthetic,ar
+قلبي يدق ببطء شديد وأشعر بضعف,Cardiologie,synthetic,ar
+تم تشخيصي مؤخراً بالرجفان الأذيني,Cardiologie,synthetic,ar
+أشعر بآلام في منطقة القلب بعد الأكل,Cardiologie,synthetic,ar
+أُصبت بنوبة قلبية قبل أسبوعين وأنا في مرحلة التعافي,Cardiologie,synthetic,ar
+ضغط الدم مرتفع جداً مع صداع شديد,Cardiologie,synthetic,ar
+أعاني من آلام صدرية ليلية شديدة جداً,Cardiologie,synthetic,ar
+قلبي يتوقف لثوانٍ ثم يعود للعمل,Cardiologie,synthetic,ar
+أعاني من الذبحة الصدرية مع ألم عند الجهد,Cardiologie,synthetic,ar
+أعاني من دوالي ومشاكل في الدورة الدموية,Cardiologie,synthetic,ar
+ألم ينزل إلى الذراع الأيمن مع ضيق تنفس,Cardiologie,synthetic,ar
+أشعر بدوار مع ضربات قلب غير منتظمة,Cardiologie,synthetic,ar
+لدي تشوه خلقي في القلب وأعاني من ضيق التنفس,Cardiologie,synthetic,ar
+قلبي يخفق بشدة عندما أكون تحت ضغط,Cardiologie,synthetic,ar
+لدي ألم في الصدر مع غثيان وتقيؤ,Cardiologie,synthetic,ar
+أعاني من اضطراب في نظم القلب منذ أشهر,Cardiologie,synthetic,ar
+ضغطي منخفض جداً مع دوار وإرهاق,Cardiologie,synthetic,ar
+أشعر بانضغاط في الصدر عند المشي,Cardiologie,synthetic,ar
+لدي تورم في الكاحلين مع ضيق تنفس ليلاً,Cardiologie,synthetic,ar
+قلبي يدق بأكثر من مئة وخمسين نبضة في الدقيقة,Cardiologie,synthetic,ar
+لدي ألم في الصدر مستمر منذ الصباح,Cardiologie,synthetic,ar
+je tousse depuis plus de trois semaines sans arrêt,Pneumologie,synthetic,fr
+j'ai du mal à respirer et une douleur dans la poitrine,Pneumologie,synthetic,fr
+je crache du sang depuis quelques jours,Pneumologie,synthetic,fr
+j'ai une toux avec du mucus verdâtre et de la fièvre,Pneumologie,synthetic,fr
+je souffre d'asthme et mes crises deviennent plus fréquentes,Pneumologie,synthetic,fr
+j'ai un sifflement dans la poitrine quand je respire,Pneumologie,synthetic,fr
+j'ai perdu beaucoup de poids avec une toux persistante,Pneumologie,synthetic,fr
+je suis essoufflé en marchant sur terrain plat,Pneumologie,synthetic,fr
+j'ai une pneumonie avec forte fièvre et toux grasse,Pneumologie,synthetic,fr
+je souffre de bronchite chronique depuis des années,Pneumologie,synthetic,fr
+j'ai une toux nocturne qui m'empêche de dormir,Pneumologie,synthetic,fr
+je souffre de BPCO et mon souffle se raccourcit,Pneumologie,synthetic,fr
+j'ai une douleur dans le côté droit quand je respire profondément,Pneumologie,synthetic,fr
+j'ai fait une embolie pulmonaire et j'ai du mal à respirer,Pneumologie,synthetic,fr
+je souffre d'apnée du sommeil et je suis épuisé le matin,Pneumologie,synthetic,fr
+ma toux dure depuis deux mois avec expectorations,Pneumologie,synthetic,fr
+j'ai une pleurésie avec douleur intense à la respiration,Pneumologie,synthetic,fr
+je souffre de fibrose pulmonaire et mon souffle diminue,Pneumologie,synthetic,fr
+j'ai une bronchite aiguë avec fièvre à 39,Pneumologie,synthetic,fr
+je crache du mucus jaune épais tous les matins,Pneumologie,synthetic,fr
+j'ai une crise d'asthme sévère qui ne répond pas à la pompe,Pneumologie,synthetic,fr
+j'ai une toux avec sang et fièvre persistante,Pneumologie,synthetic,fr
+je souffre d'allergie respiratoire avec crises fréquentes,Pneumologie,synthetic,fr
+j'ai une douleur thoracique qui s'aggrave à l'inspiration,Pneumologie,synthetic,fr
+je suis fumeur depuis 20 ans et j'ai une toux chronique,Pneumologie,synthetic,fr
+j'ai été exposé à de la poussière et j'ai du mal à respirer,Pneumologie,synthetic,fr
+j'ai une toux avec fièvre et frissons depuis une semaine,Pneumologie,synthetic,fr
+mon essoufflement empire de semaine en semaine,Pneumologie,synthetic,fr
+j'ai un épanchement pleural diagnostiqué à la radio,Pneumologie,synthetic,fr
+je fais des crises d'essoufflement nocturnes,Pneumologie,synthetic,fr
+j'ai une toux sèche et irritante depuis un mois,Pneumologie,synthetic,fr
+j'ai une infection pulmonaire avec crachats purulents,Pneumologie,synthetic,fr
+je souffre de sarcoïdose pulmonaire,Pneumologie,synthetic,fr
+j'ai du mal à respirer et je transpire beaucoup la nuit,Pneumologie,synthetic,fr
+j'ai une tuberculose pulmonaire confirmée,Pneumologie,synthetic,fr
+je ressens une oppression dans la poitrine et un sifflement,Pneumologie,synthetic,fr
+j'ai une toux qui empire la nuit et au petit matin,Pneumologie,synthetic,fr
+j'ai une bronchite avec crachats verdâtres et fièvre,Pneumologie,synthetic,fr
+je souffre de rhinite allergique avec toux chronique,Pneumologie,synthetic,fr
+j'ai une douleur vive dans la poitrine et je tousse du sang,Pneumologie,synthetic,fr
+أعاني من سعال مستمر منذ أكثر من ثلاثة أسابيع,Pneumologie,synthetic,ar
+أجد صعوبة في التنفس مع ألم في الصدر,Pneumologie,synthetic,ar
+أبصق دماً منذ أيام,Pneumologie,synthetic,ar
+لدي سعال مع مخاط أخضر وحمى,Pneumologie,synthetic,ar
+أعاني من الربو ونوباته تتكرر أكثر,Pneumologie,synthetic,ar
+أسمع صفيراً في صدري عند التنفس,Pneumologie,synthetic,ar
+فقدت وزناً كثيراً مع سعال مستمر,Pneumologie,synthetic,ar
+أشعر بضيق في التنفس عند المشي على أرض مستوية,Pneumologie,synthetic,ar
+أعاني من التهاب رئوي مع حمى شديدة وسعال,Pneumologie,synthetic,ar
+أعاني من التهاب الشعب الهوائية المزمن منذ سنوات,Pneumologie,synthetic,ar
+السعال الليلي يمنعني من النوم,Pneumologie,synthetic,ar
+أعاني من مرض الانسداد الرئوي وتنفسي يقصر,Pneumologie,synthetic,ar
+أشعر بألم في الجانب الأيمن عند التنفس العميق,Pneumologie,synthetic,ar
+أُصبت بجلطة رئوية وأجد صعوبة في التنفس,Pneumologie,synthetic,ar
+أعاني من انقطاع التنفس أثناء النوم وأستيقظ منهكاً,Pneumologie,synthetic,ar
+سعالي مستمر منذ شهرين مع إفرازات,Pneumologie,synthetic,ar
+أعاني من ذات الجنب مع ألم شديد عند التنفس,Pneumologie,synthetic,ar
+أعاني من التليف الرئوي وتنفسي يتراجع,Pneumologie,synthetic,ar
+لدي التهاب شعبي حاد مع حمى تسع وثلاثين,Pneumologie,synthetic,ar
+أبصق مخاطاً أصفر كثيفاً كل صباح,Pneumologie,synthetic,ar
+نوبة ربو حادة لا تستجيب للبخاخ,Pneumologie,synthetic,ar
+لدي سعال مع دم وحمى مستمرة,Pneumologie,synthetic,ar
+أعاني من حساسية تنفسية مع نوبات متكررة,Pneumologie,synthetic,ar
+ألم في الصدر يزداد عند الشهيق,Pneumologie,synthetic,ar
+أنا مدخن منذ عشرين عاماً ولدي سعال مزمن,Pneumologie,synthetic,ar
+تعرضت للغبار وأجد صعوبة في التنفس,Pneumologie,synthetic,ar
+لدي سعال مع حمى وقشعريرة منذ أسبوع,Pneumologie,synthetic,ar
+ضيق التنفس يزداد سوءاً أسبوعاً بعد أسبوع,Pneumologie,synthetic,ar
+تم تشخيصي بانصباب جنبي في الأشعة,Pneumologie,synthetic,ar
+أعاني من نوبات ضيق تنفس ليلية,Pneumologie,synthetic,ar
+لدي سعال جاف ومزعج منذ شهر,Pneumologie,synthetic,ar
+لدي عدوى في الرئة مع بلغم قيحي,Pneumologie,synthetic,ar
+أعاني من الساركويدوز الرئوي,Pneumologie,synthetic,ar
+أجد صعوبة في التنفس وأتعرق كثيراً ليلاً,Pneumologie,synthetic,ar
+تم تأكيد تشخيص السل الرئوي لدي,Pneumologie,synthetic,ar
+أشعر بانضغاط في الصدر وصفير عند التنفس,Pneumologie,synthetic,ar
+السعال يشتد ليلاً وفي الصباح الباكر,Pneumologie,synthetic,ar
+لدي التهاب شعبي مع بلغم أخضر وحمى,Pneumologie,synthetic,ar
+أعاني من التهاب الأنف التحسسي مع سعال مزمن,Pneumologie,synthetic,ar
+لدي ألم حاد في الصدر وأسعل دماً,Pneumologie,synthetic,ar
+j'ai de violents maux de tête depuis plusieurs jours,Neurologie,synthetic,fr
+j'ai eu une crise d'épilepsie hier soir,Neurologie,synthetic,fr
+je ressens un engourdissement dans le bras gauche,Neurologie,synthetic,fr
+j'ai perdu connaissance pendant quelques minutes,Neurologie,synthetic,fr
+j'ai des vertiges très forts avec nausées,Neurologie,synthetic,fr
+j'ai du mal à parler correctement depuis ce matin,Neurologie,synthetic,fr
+je souffre de migraines avec aura très invalidantes,Neurologie,synthetic,fr
+j'ai une faiblesse dans la jambe droite soudaine,Neurologie,synthetic,fr
+je tremble des mains sans pouvoir contrôler,Neurologie,synthetic,fr
+j'ai une paralysie partielle du visage,Neurologie,synthetic,fr
+je souffre de la maladie de Parkinson et mes tremblements empirent,Neurologie,synthetic,fr
+j'ai des fourmillements dans les pieds et les mains,Neurologie,synthetic,fr
+j'ai eu un AVC et j'ai du mal à bouger le bras,Neurologie,synthetic,fr
+je souffre de sclérose en plaques avec des rechutes,Neurologie,synthetic,fr
+j'ai des troubles de la mémoire importants,Neurologie,synthetic,fr
+j'ai une douleur brûlante qui suit le long de la jambe,Neurologie,synthetic,fr
+j'ai perdu la vision d'un oeil temporairement,Neurologie,synthetic,fr
+j'ai des maux de tête très forts au réveil,Neurologie,synthetic,fr
+je souffre de névralgie faciale très douloureuse,Neurologie,synthetic,fr
+j'ai une hernie discale avec douleur dans la jambe,Neurologie,synthetic,fr
+je marche de façon instable et je tombe souvent,Neurologie,synthetic,fr
+j'ai des convulsions et pertes de conscience répétées,Neurologie,synthetic,fr
+j'ai une douleur électrique dans le cou vers le bras,Neurologie,synthetic,fr
+je souffre de neuropathie diabétique avec douleurs nocturnes,Neurologie,synthetic,fr
+j'ai des maux de tête qui durent plusieurs jours,Neurologie,synthetic,fr
+j'ai une confusion mentale soudaine et désorientation,Neurologie,synthetic,fr
+je souffre d'hydrocéphalie et j'ai des maux de tête sévères,Neurologie,synthetic,fr
+j'ai des difficultés à avaler depuis quelques jours,Neurologie,synthetic,fr
+j'ai une douleur dans le nerf sciatique très intense,Neurologie,synthetic,fr
+je souffre de la maladie d'Alzheimer débutante,Neurologie,synthetic,fr
+j'ai des absences fréquentes je perds le fil,Neurologie,synthetic,fr
+j'ai une faiblesse musculaire progressive depuis un an,Neurologie,synthetic,fr
+je souffre de migraines avec vomissements chaque semaine,Neurologie,synthetic,fr
+j'ai une paralysie de Bell du côté gauche du visage,Neurologie,synthetic,fr
+j'ai des douleurs neuropathiques brûlantes dans les jambes,Neurologie,synthetic,fr
+je souffre de syndrome du canal carpien avec engourdissement,Neurologie,synthetic,fr
+j'ai une tumeur cérébrale diagnostiquée récemment,Neurologie,synthetic,fr
+j'ai des crises de migraine avec troubles visuels,Neurologie,synthetic,fr
+je souffre de polyneuropathie avec sensation de brûlure,Neurologie,synthetic,fr
+j'ai une déviation de la bouche et je parle mal,Neurologie,synthetic,fr
+أعاني من صداع حاد منذ عدة أيام,Neurologie,synthetic,ar
+أُصبت بنوبة صرع أمس في المساء,Neurologie,synthetic,ar
+أشعر بخدر في الذراع الأيسر,Neurologie,synthetic,ar
+فقدت وعيي لعدة دقائق,Neurologie,synthetic,ar
+أعاني من دوار شديد مع غثيان,Neurologie,synthetic,ar
+أجد صعوبة في الكلام بشكل صحيح منذ الصباح,Neurologie,synthetic,ar
+أعاني من الشقيقة مع الهالة وهي تعيق حياتي,Neurologie,synthetic,ar
+لدي ضعف مفاجئ في الساق اليمنى,Neurologie,synthetic,ar
+أرتعش في يديّ دون أن أتحكم,Neurologie,synthetic,ar
+لدي شلل جزئي في وجهي,Neurologie,synthetic,ar
+أعاني من مرض باركنسون ورعشتي تزداد سوءاً,Neurologie,synthetic,ar
+أشعر بتنميل في قدميّ ويديّ,Neurologie,synthetic,ar
+أُصبت بسكتة دماغية وأجد صعوبة في تحريك ذراعي,Neurologie,synthetic,ar
+أعاني من التصلب المتعدد مع انتكاسات متكررة,Neurologie,synthetic,ar
+لدي اضطرابات في الذاكرة ملحوظة,Neurologie,synthetic,ar
+أشعر بألم حارق يمتد على طول الساق,Neurologie,synthetic,ar
+فقدت البصر في عين واحدة بشكل مؤقت,Neurologie,synthetic,ar
+أعاني من صداع شديد عند الاستيقاظ,Neurologie,synthetic,ar
+أعاني من ألم عصبي في الوجه شديد جداً,Neurologie,synthetic,ar
+لدي فتق في القرص الفقري مع ألم في الساق,Neurologie,synthetic,ar
+مشيتي غير مستقرة وأسقط كثيراً,Neurologie,synthetic,ar
+لدي تشنجات وفقدان وعي متكرر,Neurologie,synthetic,ar
+أشعر بألم كهربائي في الرقبة يمتد إلى الذراع,Neurologie,synthetic,ar
+أعاني من اعتلال الأعصاب السكري مع آلام ليلية,Neurologie,synthetic,ar
+لدي صداع يستمر لأيام,Neurologie,synthetic,ar
+لدي ارتباك ذهني مفاجئ وتشوش,Neurologie,synthetic,ar
+أعاني من استسقاء الدماغ مع صداع شديد,Neurologie,synthetic,ar
+أجد صعوبة في البلع منذ أيام,Neurologie,synthetic,ar
+ألم العصب الوركي شديد جداً,Neurologie,synthetic,ar
+أعاني من مرض الزهايمر في مراحله الأولى,Neurologie,synthetic,ar
+لدي نوبات غياب متكررة أفقد فيها التركيز,Neurologie,synthetic,ar
+لدي ضعف عضلي تدريجي منذ سنة,Neurologie,synthetic,ar
+أعاني من الشقيقة مع التقيؤ كل أسبوع,Neurologie,synthetic,ar
+لدي شلل بيل في الجانب الأيسر من وجهي,Neurologie,synthetic,ar
+أعاني من آلام عصبية حارقة في الساقين,Neurologie,synthetic,ar
+أعاني من متلازمة النفق الرسغي مع تنميل,Neurologie,synthetic,ar
+تم تشخيصي مؤخراً بورم في الدماغ,Neurologie,synthetic,ar
+لدي نوبات شقيقة مع اضطرابات بصرية,Neurologie,synthetic,ar
+أعاني من اعتلال الأعصاب المتعدد مع حرقة,Neurologie,synthetic,ar
+لدي انحراف في الفم وأتحدث بصعوبة,Neurologie,synthetic,ar
+j'ai une éruption cutanée avec démangeaisons intenses,Dermatologie,synthetic,fr
+j'ai une tache sur la peau qui a changé de couleur,Dermatologie,synthetic,fr
+j'ai de l'acné sévère sur le visage et le dos,Dermatologie,synthetic,fr
+j'ai des plaques rouges et squameuses sur les coudes,Dermatologie,synthetic,fr
+j'ai une allergie cutanée avec urticaire,Dermatologie,synthetic,fr
+j'ai une plaie qui ne cicatrise pas depuis deux semaines,Dermatologie,synthetic,fr
+j'ai des boutons purulents qui se multiplient,Dermatologie,synthetic,fr
+j'ai un eczéma chronique qui s'aggrave,Dermatologie,synthetic,fr
+j'ai une tache brune suspecte sur le bras,Dermatologie,synthetic,fr
+j'ai du psoriasis étendu sur tout le corps,Dermatologie,synthetic,fr
+j'ai des vésicules douloureuses sur le tronc,Dermatologie,synthetic,fr
+j'ai une infection fongique entre les orteils,Dermatologie,synthetic,fr
+j'ai des plaques blanches sur la peau,Dermatologie,synthetic,fr
+j'ai une démangeaison généralisée sans éruption visible,Dermatologie,synthetic,fr
+j'ai des verrues qui se multiplient sur les mains,Dermatologie,synthetic,fr
+j'ai un zona avec douleur brûlante sur un côté,Dermatologie,synthetic,fr
+j'ai une perte de cheveux massive depuis un mois,Dermatologie,synthetic,fr
+j'ai une rougeur au visage avec brûlures,Dermatologie,synthetic,fr
+j'ai un grain de beauté qui saigne,Dermatologie,synthetic,fr
+j'ai une réaction allergique cutanée sévère,Dermatologie,synthetic,fr
+j'ai des taches de dépigmentation sur le visage,Dermatologie,synthetic,fr
+j'ai une dermatite de contact après avoir utilisé un produit,Dermatologie,synthetic,fr
+j'ai des furoncles douloureux dans le cou,Dermatologie,synthetic,fr
+j'ai une peau très sèche qui se craquèle et saigne,Dermatologie,synthetic,fr
+j'ai une éruption autour de la bouche avec brûlures,Dermatologie,synthetic,fr
+j'ai de la rosacée avec rougeurs permanentes,Dermatologie,synthetic,fr
+j'ai des cicatrices chéloïdes qui grossissent,Dermatologie,synthetic,fr
+j'ai une infection bactérienne de la peau avec pus,Dermatologie,synthetic,fr
+j'ai des éruptions bulleuses sur les bras,Dermatologie,synthetic,fr
+j'ai une teigne sur le cuir chevelu,Dermatologie,synthetic,fr
+j'ai des plaques qui démangent sur le cuir chevelu,Dermatologie,synthetic,fr
+j'ai une peau jaunâtre avec démangeaisons,Dermatologie,synthetic,fr
+j'ai des vergetures qui saignent,Dermatologie,synthetic,fr
+j'ai une urticaire chronique depuis plusieurs mois,Dermatologie,synthetic,fr
+j'ai une éruption après une prise de médicament,Dermatologie,synthetic,fr
+j'ai une infection du cuir chevelu avec croûtes,Dermatologie,synthetic,fr
+j'ai des boutons rouges qui brûlent sur le visage,Dermatologie,synthetic,fr
+j'ai une peau écailleuse et épaisse sur les jambes,Dermatologie,synthetic,fr
+j'ai une tache qui grandit et change de forme,Dermatologie,synthetic,fr
+j'ai des lésions cutanées suspectes sur le dos,Dermatologie,synthetic,fr
+لدي طفح جلدي مع حكة شديدة,Dermatologie,synthetic,ar
+لدي بقعة على الجلد تغير لونها,Dermatologie,synthetic,ar
+أعاني من حب الشباب الحاد على الوجه والظهر,Dermatologie,synthetic,ar
+لدي لويحات حمراء متقشرة على المرفقين,Dermatologie,synthetic,ar
+لدي حساسية جلدية مع شرى,Dermatologie,synthetic,ar
+لدي جرح لا يلتئم منذ أسبوعين,Dermatologie,synthetic,ar
+لدي حبوب قيحية تتكاثر,Dermatologie,synthetic,ar
+أعاني من الإكزيما المزمنة التي تزداد سوءاً,Dermatologie,synthetic,ar
+لدي بقعة بنية مشبوهة على الذراع,Dermatologie,synthetic,ar
+أعاني من الصدفية المنتشرة على الجسم كله,Dermatologie,synthetic,ar
+لدي حويصلات مؤلمة على الجذع,Dermatologie,synthetic,ar
+لدي عدوى فطرية بين أصابع القدم,Dermatologie,synthetic,ar
+لدي بقع بيضاء على الجلد,Dermatologie,synthetic,ar
+أعاني من حكة عامة دون طفح ظاهر,Dermatologie,synthetic,ar
+لدي ثآليل تتكاثر على اليدين,Dermatologie,synthetic,ar
+أعاني من الهربس النطاقي مع ألم حارق على أحد الجانبين,Dermatologie,synthetic,ar
+أعاني من تساقط كثيف للشعر منذ شهر,Dermatologie,synthetic,ar
+لدي احمرار في الوجه مع حرقة,Dermatologie,synthetic,ar
+شامتي تنزف,Dermatologie,synthetic,ar
+لدي تفاعل حساسية جلدية حاد,Dermatologie,synthetic,ar
+لدي بقع مفقودة الصبغة على الوجه,Dermatologie,synthetic,ar
+لدي التهاب جلدي تماسي بعد استخدام منتج معين,Dermatologie,synthetic,ar
+لدي دمامل مؤلمة في الرقبة,Dermatologie,synthetic,ar
+جلدي جاف جداً يتشقق وينزف,Dermatologie,synthetic,ar
+لدي طفح حول الفم مع حرقة,Dermatologie,synthetic,ar
+أعاني من الوردية مع احمرار دائم,Dermatologie,synthetic,ar
+لدي ندبات جدرانية تكبر,Dermatologie,synthetic,ar
+لدي عدوى بكتيرية في الجلد مع صديد,Dermatologie,synthetic,ar
+لدي طفح فقاعي على الذراعين,Dermatologie,synthetic,ar
+لدي قوباء على فروة الرأس,Dermatologie,synthetic,ar
+لدي لويحات تحك على فروة الرأس,Dermatologie,synthetic,ar
+جلدي يميل للاصفرار مع حكة,Dermatologie,synthetic,ar
+علامات التمدد لديّ تنزف,Dermatologie,synthetic,ar
+أعاني من الشرى المزمن منذ أشهر,Dermatologie,synthetic,ar
+لدي طفح بعد تناول دواء,Dermatologie,synthetic,ar
+لدي عدوى في فروة الرأس مع قشور,Dermatologie,synthetic,ar
+لدي حبوب حمراء تحرق على الوجه,Dermatologie,synthetic,ar
+جلد ساقيّ متقشر وسميك,Dermatologie,synthetic,ar
+لدي بقعة تكبر وتتغير شكلها,Dermatologie,synthetic,ar
+لدي آفات جلدية مشبوهة على الظهر,Dermatologie,synthetic,ar
+j'ai des douleurs abdominales très intenses depuis hier,Gastroentérologie,synthetic,fr
+j'ai de la diarrhée depuis plusieurs jours avec crampes,Gastroentérologie,synthetic,fr
+je vomis tout ce que je mange depuis deux jours,Gastroentérologie,synthetic,fr
+j'ai du sang dans mes selles,Gastroentérologie,synthetic,fr
+j'ai une douleur à l'estomac qui brûle après les repas,Gastroentérologie,synthetic,fr
+j'ai un reflux gastrique très douloureux,Gastroentérologie,synthetic,fr
+j'ai perdu l'appétit et je maigris rapidement,Gastroentérologie,synthetic,fr
+j'ai des ballonnements permanents très inconfortables,Gastroentérologie,synthetic,fr
+j'ai des nausées et vomissements depuis une semaine,Gastroentérologie,synthetic,fr
+j'ai une douleur en haut à droite de l'abdomen,Gastroentérologie,synthetic,fr
+je souffre de constipation sévère depuis deux semaines,Gastroentérologie,synthetic,fr
+j'ai la jaunisse avec des urines très foncées,Gastroentérologie,synthetic,fr
+j'ai des douleurs de coliques très intenses,Gastroentérologie,synthetic,fr
+j'ai des hémorroïdes douloureuses qui saignent,Gastroentérologie,synthetic,fr
+j'ai une ulcère gastrique diagnostiqué récemment,Gastroentérologie,synthetic,fr
+j'ai des douleurs abdominales nocturnes qui me réveillent,Gastroentérologie,synthetic,fr
+j'ai une cirrhose du foie et j'ai le ventre gonflé,Gastroentérologie,synthetic,fr
+j'ai de la diarrhée avec du sang et de la fièvre,Gastroentérologie,synthetic,fr
+je souffre de la maladie de Crohn avec rechutes fréquentes,Gastroentérologie,synthetic,fr
+j'ai une pancréatite aiguë avec douleur insupportable,Gastroentérologie,synthetic,fr
+j'ai des douleurs en bas à gauche de l'abdomen,Gastroentérologie,synthetic,fr
+j'ai des selles noires qui me font peur,Gastroentérologie,synthetic,fr
+j'ai une appendicite suspectée avec fièvre,Gastroentérologie,synthetic,fr
+je souffre du syndrome du côlon irritable,Gastroentérologie,synthetic,fr
+j'ai une hernie inguinale douloureuse,Gastroentérologie,synthetic,fr
+j'ai des brûlures d'estomac permanentes,Gastroentérologie,synthetic,fr
+j'ai une gastroentérite avec diarrhée et vomissements,Gastroentérologie,synthetic,fr
+j'ai des calculs biliaires très douloureux,Gastroentérologie,synthetic,fr
+j'ai une colite ulcéreuse avec saignements fréquents,Gastroentérologie,synthetic,fr
+j'ai des douleurs abdominales diffuses et fièvre,Gastroentérologie,synthetic,fr
+j'ai une indigestion très douloureuse,Gastroentérologie,synthetic,fr
+j'ai le ventre très gonflé avec gaz depuis plusieurs jours,Gastroentérologie,synthetic,fr
+j'ai une hépatite virale avec fatigue extrême,Gastroentérologie,synthetic,fr
+j'ai des douleurs après chaque repas,Gastroentérologie,synthetic,fr
+j'ai une occlusion intestinale suspectée,Gastroentérologie,synthetic,fr
+j'ai perdu dix kilos en deux mois sans régime,Gastroentérologie,synthetic,fr
+j'ai des selles très liquides plusieurs fois par jour,Gastroentérologie,synthetic,fr
+j'ai une douleur épigastrique très forte,Gastroentérologie,synthetic,fr
+j'ai des nausées le matin à jeun depuis des semaines,Gastroentérologie,synthetic,fr
+j'ai des crampes intestinales après chaque repas,Gastroentérologie,synthetic,fr
+أعاني من آلام في البطن شديدة جداً منذ أمس,Gastroentérologie,synthetic,ar
+لدي إسهال منذ أيام مع تقلصات,Gastroentérologie,synthetic,ar
+أتقيأ كل ما آكله منذ يومين,Gastroentérologie,synthetic,ar
+لدي دم في البراز,Gastroentérologie,synthetic,ar
+أشعر بحرقة في المعدة بعد الأكل,Gastroentérologie,synthetic,ar
+أعاني من ارتداد حمضي مؤلم جداً,Gastroentérologie,synthetic,ar
+فقدت شهيتي وأنقص وزني بسرعة,Gastroentérologie,synthetic,ar
+أعاني من انتفاخ مستمر مزعج جداً,Gastroentérologie,synthetic,ar
+لدي غثيان وتقيؤ منذ أسبوع,Gastroentérologie,synthetic,ar
+لدي ألم في أعلى يمين البطن,Gastroentérologie,synthetic,ar
+أعاني من إمساك شديد منذ أسبوعين,Gastroentérologie,synthetic,ar
+لدي يرقان مع بول داكن جداً,Gastroentérologie,synthetic,ar
+لدي آلام مغص شديدة جداً,Gastroentérologie,synthetic,ar
+أعاني من بواسير مؤلمة تنزف,Gastroentérologie,synthetic,ar
+تم تشخيصي مؤخراً بقرحة في المعدة,Gastroentérologie,synthetic,ar
+آلام البطن الليلية توقظني من النوم,Gastroentérologie,synthetic,ar
+أعاني من تليف الكبد وبطني منتفخ,Gastroentérologie,synthetic,ar
+لدي إسهال مع دم وحمى,Gastroentérologie,synthetic,ar
+أعاني من مرض كرون مع انتكاسات متكررة,Gastroentérologie,synthetic,ar
+أعاني من التهاب البنكرياس الحاد مع ألم لا يُحتمل,Gastroentérologie,synthetic,ar
+لدي ألم في أسفل يسار البطن,Gastroentérologie,synthetic,ar
+برازي أسود اللون وهذا يخيفني,Gastroentérologie,synthetic,ar
+يُشتبه في إصابتي بالتهاب الزائدة الدودية مع حمى,Gastroentérologie,synthetic,ar
+أعاني من متلازمة القولون العصبي,Gastroentérologie,synthetic,ar
+لدي فتق إربي مؤلم,Gastroentérologie,synthetic,ar
+أعاني من حرقة المعدة الدائمة,Gastroentérologie,synthetic,ar
+لدي التهاب معدي معوي مع إسهال وتقيؤ,Gastroentérologie,synthetic,ar
+لدي حصوات في المرارة مؤلمة جداً,Gastroentérologie,synthetic,ar
+أعاني من التهاب القولون التقرحي مع نزيف متكرر,Gastroentérologie,synthetic,ar
+لدي آلام في البطن منتشرة مع حمى,Gastroentérologie,synthetic,ar
+أعاني من عسر هضم مؤلم جداً,Gastroentérologie,synthetic,ar
+بطني منتفخ جداً مع غازات منذ أيام,Gastroentérologie,synthetic,ar
+أعاني من التهاب الكبد الفيروسي مع إرهاق شديد,Gastroentérologie,synthetic,ar
+لدي ألم بعد كل وجبة,Gastroentérologie,synthetic,ar
+يُشتبه في إصابتي بانسداد معوي,Gastroentérologie,synthetic,ar
+خسرت عشرة كيلوغرامات في شهرين دون حمية,Gastroentérologie,synthetic,ar
+لدي إسهال مائي عدة مرات يومياً,Gastroentérologie,synthetic,ar
+لدي ألم شديد في الشرسوف,Gastroentérologie,synthetic,ar
+أشعر بغثيان صباحاً على معدة فارغة منذ أسابيع,Gastroentérologie,synthetic,ar
+لدي تقلصات معوية بعد كل وجبة,Gastroentérologie,synthetic,ar
+j'ai une douleur dans le genou qui empire à la marche,Orthopédie,synthetic,fr
+je me suis fracturé le poignet en tombant,Orthopédie,synthetic,fr
+j'ai mal au dos depuis plusieurs semaines,Orthopédie,synthetic,fr
+j'ai une entorse à la cheville,Orthopédie,synthetic,fr
+j'ai une douleur dans l'épaule qui irradie vers le bras,Orthopédie,synthetic,fr
+j'ai du mal à lever le bras au dessus de la tête,Orthopédie,synthetic,fr
+j'ai une lombalgie chronique qui m'empêche de travailler,Orthopédie,synthetic,fr
+j'ai une fracture du col du fémur,Orthopédie,synthetic,fr
+j'ai une douleur dans la hanche qui empire la nuit,Orthopédie,synthetic,fr
+je souffre d'arthrose sévère au genou,Orthopédie,synthetic,fr
+j'ai une tendinite à l'épaule très douloureuse,Orthopédie,synthetic,fr
+j'ai les pieds plats et des douleurs en marchant,Orthopédie,synthetic,fr
+j'ai un kyste au poignet qui grossit,Orthopédie,synthetic,fr
+j'ai une scoliose diagnostiquée à l'adolescence,Orthopédie,synthetic,fr
+j'ai une douleur dans le coude lors des mouvements,Orthopédie,synthetic,fr
+je souffre d'arthrite rhumatoïde dans les mains,Orthopédie,synthetic,fr
+j'ai une luxation de l'épaule récidivante,Orthopédie,synthetic,fr
+j'ai mal au cou avec raideur matinale,Orthopédie,synthetic,fr
+j'ai une douleur au talon le matin au réveil,Orthopédie,synthetic,fr
+j'ai une fracture de stress dans le pied,Orthopédie,synthetic,fr
+j'ai les doigts qui se déforment avec douleur,Orthopédie,synthetic,fr
+j'ai une douleur dans le genou après le sport,Orthopédie,synthetic,fr
+je souffre d'ostéoporose avec douleurs osseuses,Orthopédie,synthetic,fr
+j'ai une rupture du ligament croisé,Orthopédie,synthetic,fr
+j'ai une douleur dans le bas du dos qui descend dans la jambe,Orthopédie,synthetic,fr
+j'ai un blocage dans le genou je ne peux plus le plier,Orthopédie,synthetic,fr
+j'ai une cervicalgie avec maux de tête,Orthopédie,synthetic,fr
+j'ai une douleur à l'articulation du pouce,Orthopédie,synthetic,fr
+je souffre de bursite à la hanche,Orthopédie,synthetic,fr
+j'ai une raideur articulaire le matin qui dure longtemps,Orthopédie,synthetic,fr
+j'ai une douleur à l'os du talon en marchant,Orthopédie,synthetic,fr
+j'ai un gonflement du genou après une chute,Orthopédie,synthetic,fr
+j'ai une douleur dans l'avant bras lors de l'écriture,Orthopédie,synthetic,fr
+je souffre de polyarthrite avec déformations,Orthopédie,synthetic,fr
+j'ai une douleur dans la colonne vertébrale qui s'aggrave,Orthopédie,synthetic,fr
+j'ai une tendinite d'Achille très douloureuse,Orthopédie,synthetic,fr
+j'ai une fracture de la clavicule après un accident,Orthopédie,synthetic,fr
+mes articulations craquent avec douleur,Orthopédie,synthetic,fr
+j'ai une douleur intense dans la cuisse sans traumatisme,Orthopédie,synthetic,fr
+لدي ألم في الركبة يزداد عند المشي,Orthopédie,synthetic,ar
+كسرت رسغي عند السقوط,Orthopédie,synthetic,ar
+أعاني من ألم في الظهر منذ أسابيع,Orthopédie,synthetic,ar
+لدي التواء في الكاحل,Orthopédie,synthetic,ar
+لدي ألم في الكتف يمتد إلى الذراع,Orthopédie,synthetic,ar
+أجد صعوبة في رفع ذراعي فوق الرأس,Orthopédie,synthetic,ar
+أعاني من آلام أسفل الظهر المزمنة التي تمنعني من العمل,Orthopédie,synthetic,ar
+لدي كسر في عنق عظمة الفخذ,Orthopédie,synthetic,ar
+لدي ألم في الورك يشتد ليلاً,Orthopédie,synthetic,ar
+أعاني من خشونة شديدة في الركبة,Orthopédie,synthetic,ar
+لدي التهاب وتر الكتف مؤلم جداً,Orthopédie,synthetic,ar
+لدي قدم مسطحة وآلام عند المشي,Orthopédie,synthetic,ar
+لدي كيس في الرسغ يكبر,Orthopédie,synthetic,ar
+تم تشخيصي بالجنف في المراهقة,Orthopédie,synthetic,ar
+لدي ألم في المرفق عند الحركة,Orthopédie,synthetic,ar
+أعاني من التهاب المفاصل الروماتويدي في اليدين,Orthopédie,synthetic,ar
+لدي خلع متكرر في الكتف,Orthopédie,synthetic,ar
+لدي ألم في الرقبة مع تيبس صباحي,Orthopédie,synthetic,ar
+أعاني من ألم في الكعب صباح الاستيقاظ,Orthopédie,synthetic,ar
+لدي كسر إجهادي في القدم,Orthopédie,synthetic,ar
+أصابعي تتشوه مع ألم,Orthopédie,synthetic,ar
+لدي ألم في الركبة بعد ممارسة الرياضة,Orthopédie,synthetic,ar
+أعاني من هشاشة العظام مع آلام في العظام,Orthopédie,synthetic,ar
+لدي تمزق في الرباط الصليبي,Orthopédie,synthetic,ar
+لدي ألم في أسفل الظهر ينزل إلى الساق,Orthopédie,synthetic,ar
+ركبتي مقفلة ولا أستطيع ثنيها,Orthopédie,synthetic,ar
+لدي ألم في عنق الرحم مع صداع,Orthopédie,synthetic,ar
+لدي ألم في مفصل الإبهام,Orthopédie,synthetic,ar
+أعاني من التهاب الجراب في الورك,Orthopédie,synthetic,ar
+لدي تيبس في المفاصل صباحاً يستمر طويلاً,Orthopédie,synthetic,ar
+أعاني من ألم في عظمة الكعب عند المشي,Orthopédie,synthetic,ar
+ركبتي منتفخة بعد سقوط,Orthopédie,synthetic,ar
+لدي ألم في الساعد عند الكتابة,Orthopédie,synthetic,ar
+أعاني من التهاب مفاصل متعدد مع تشوهات,Orthopédie,synthetic,ar
+لدي ألم في العمود الفقري يزداد سوءاً,Orthopédie,synthetic,ar
+لدي التهاب وتر أكيلس مؤلم جداً,Orthopédie,synthetic,ar
+كسرت الترقوة في حادث,Orthopédie,synthetic,ar
+مفاصلي تطقطق مع ألم,Orthopédie,synthetic,ar
+لدي ألم شديد في الفخذ دون إصابة,Orthopédie,synthetic,ar
+j'ai une baisse soudaine de la vision dans l'oeil gauche,Ophtalmologie,synthetic,fr
+j'ai les yeux rouges et douloureux depuis ce matin,Ophtalmologie,synthetic,fr
+je vois des taches noires qui flottent devant mes yeux,Ophtalmologie,synthetic,fr
+j'ai une douleur intense dans l'oeil droit,Ophtalmologie,synthetic,fr
+ma vision est floue depuis quelques jours,Ophtalmologie,synthetic,fr
+j'ai les yeux qui larmoient constamment,Ophtalmologie,synthetic,fr
+j'ai une conjonctivite avec sécrétions jaunes,Ophtalmologie,synthetic,fr
+je vois des éclairs lumineux dans mon champ visuel,Ophtalmologie,synthetic,fr
+j'ai un gonflement de la paupière avec rougeur,Ophtalmologie,synthetic,fr
+j'ai perdu la vision centrale d'un oeil,Ophtalmologie,synthetic,fr
+je souffre de glaucome et ma vision se rétrécit,Ophtalmologie,synthetic,fr
+j'ai une cataracte qui diminue ma vision,Ophtalmologie,synthetic,fr
+j'ai les yeux très secs et irrités,Ophtalmologie,synthetic,fr
+je vois double depuis quelques heures,Ophtalmologie,synthetic,fr
+j'ai une brûlure oculaire après un produit chimique,Ophtalmologie,synthetic,fr
+j'ai un décollement de rétine suspecté,Ophtalmologie,synthetic,fr
+j'ai une douleur oculaire avec maux de tête et nausées,Ophtalmologie,synthetic,fr
+j'ai une infection oculaire avec pus,Ophtalmologie,synthetic,fr
+ma vision se trouble de façon intermittente,Ophtalmologie,synthetic,fr
+j'ai une sensibilité excessive à la lumière,Ophtalmologie,synthetic,fr
+j'ai un orgelet sur la paupière,Ophtalmologie,synthetic,fr
+je souffre de dégénérescence maculaire,Ophtalmologie,synthetic,fr
+j'ai une vision voilée comme à travers un brouillard,Ophtalmologie,synthetic,fr
+j'ai les yeux qui brûlent devant les écrans,Ophtalmologie,synthetic,fr
+j'ai une paupière qui tombe,Ophtalmologie,synthetic,fr
+je vois des halos autour des lumières la nuit,Ophtalmologie,synthetic,fr
+j'ai une rétinopathie diabétique diagnostiquée,Ophtalmologie,synthetic,fr
+j'ai une douleur oculaire profonde permanente,Ophtalmologie,synthetic,fr
+je souffre de strabisme qui s'aggrave,Ophtalmologie,synthetic,fr
+j'ai une fatigue oculaire extrême avec maux de tête,Ophtalmologie,synthetic,fr
+j'ai un corps étranger dans l'oeil,Ophtalmologie,synthetic,fr
+ma vision nocturne est très mauvaise,Ophtalmologie,synthetic,fr
+j'ai une inflammation de l'iris,Ophtalmologie,synthetic,fr
+j'ai un oeil qui dévie vers l'extérieur,Ophtalmologie,synthetic,fr
+je souffre d'une névrite optique avec douleur,Ophtalmologie,synthetic,fr
+j'ai une sécheresse oculaire sévère,Ophtalmologie,synthetic,fr
+j'ai une vision déformée les lignes droites semblent courbées,Ophtalmologie,synthetic,fr
+j'ai une conjonctivite allergique saisonnière,Ophtalmologie,synthetic,fr
+j'ai un traumatisme oculaire après un coup,Ophtalmologie,synthetic,fr
+j'ai une pression dans l'oeil très élevée,Ophtalmologie,synthetic,fr
+انخفض بصري فجأة في العين اليسرى,Ophtalmologie,synthetic,ar
+عيناي حمراوان ومؤلمتان منذ الصباح,Ophtalmologie,synthetic,ar
+أرى بقعاً سوداء عائمة أمام عيني,Ophtalmologie,synthetic,ar
+لدي ألم شديد في العين اليمنى,Ophtalmologie,synthetic,ar
+رؤيتي ضبابية منذ أيام,Ophtalmologie,synthetic,ar
+عيناي تدمعان باستمرار,Ophtalmologie,synthetic,ar
+لدي التهاب ملتحمة مع إفرازات صفراء,Ophtalmologie,synthetic,ar
+أرى وميضاً في مجال رؤيتي,Ophtalmologie,synthetic,ar
+لدي تورم في الجفن مع احمرار,Ophtalmologie,synthetic,ar
+فقدت الرؤية المركزية في إحدى عيني,Ophtalmologie,synthetic,ar
+أعاني من الجلوكوما ورؤيتي تضيق,Ophtalmologie,synthetic,ar
+لدي ماء أبيض يقلل من رؤيتي,Ophtalmologie,synthetic,ar
+عيناي جافتان ومتهيجتان,Ophtalmologie,synthetic,ar
+أرى مزدوجاً منذ ساعات,Ophtalmologie,synthetic,ar
+لدي حرق في العين بعد مادة كيميائية,Ophtalmologie,synthetic,ar
+يُشتبه في انفصال الشبكية لديّ,Ophtalmologie,synthetic,ar
+لدي ألم في العين مع صداع وغثيان,Ophtalmologie,synthetic,ar
+لدي عدوى في العين مع صديد,Ophtalmologie,synthetic,ar
+رؤيتي تتعكر بشكل متقطع,Ophtalmologie,synthetic,ar
+لدي حساسية مفرطة للضوء,Ophtalmologie,synthetic,ar
+لدي شعيرة على الجفن,Ophtalmologie,synthetic,ar
+أعاني من الضمور البقعي,Ophtalmologie,synthetic,ar
+رؤيتي مغطاة كأنني أنظر من خلال ضباب,Ophtalmologie,synthetic,ar
+عيناي تحترقان أمام الشاشات,Ophtalmologie,synthetic,ar
+جفني يسقط,Ophtalmologie,synthetic,ar
+أرى هالات حول الأضواء ليلاً,Ophtalmologie,synthetic,ar
+تم تشخيصي باعتلال الشبكية السكري,Ophtalmologie,synthetic,ar
+لدي ألم عميق دائم في العين,Ophtalmologie,synthetic,ar
+أعاني من الحول الذي يزداد سوءاً,Ophtalmologie,synthetic,ar
+لدي إرهاق شديد في العينين مع صداع,Ophtalmologie,synthetic,ar
+لدي جسم غريب في العين,Ophtalmologie,synthetic,ar
+رؤيتي الليلية سيئة جداً,Ophtalmologie,synthetic,ar
+لدي التهاب في القزحية,Ophtalmologie,synthetic,ar
+إحدى عيني تنحرف نحو الخارج,Ophtalmologie,synthetic,ar
+أعاني من التهاب العصب البصري مع ألم,Ophtalmologie,synthetic,ar
+أعاني من جفاف العين الشديد,Ophtalmologie,synthetic,ar
+رؤيتي مشوهة والخطوط المستقيمة تبدو منحنية,Ophtalmologie,synthetic,ar
+أعاني من التهاب ملتحمة تحسسي موسمي,Ophtalmologie,synthetic,ar
+تعرضت لصدمة في العين بعد ضربة,Ophtalmologie,synthetic,ar
+الضغط داخل عيني مرتفع جداً,Ophtalmologie,synthetic,ar
+j'ai une glycémie très élevée et je me sens mal,Endocrinologie,synthetic,fr
+je suis diabétique et mon insuline ne fonctionne plus bien,Endocrinologie,synthetic,fr
+j'ai une thyroïde gonflée avec difficulté à avaler,Endocrinologie,synthetic,fr
+je grossis sans manger plus et je suis très fatigué,Endocrinologie,synthetic,fr
+je maigris rapidement sans raison avec nervosité,Endocrinologie,synthetic,fr
+j'ai des bouffées de chaleur et des sueurs nocturnes,Endocrinologie,synthetic,fr
+j'ai une glycémie basse avec vertiges et tremblements,Endocrinologie,synthetic,fr
+j'ai une hypothyroïdie et je suis tout le temps fatigué,Endocrinologie,synthetic,fr
+j'ai une hyperthyroïdie avec palpitations et amaigrissement,Endocrinologie,synthetic,fr
+je souffre du diabète de type 2 mal contrôlé,Endocrinologie,synthetic,fr
+j'ai une tumeur de la thyroïde diagnostiquée,Endocrinologie,synthetic,fr
+j'ai des problèmes hormonaux avec cycles irréguliers,Endocrinologie,synthetic,fr
+j'ai une carence sévère en vitamine D,Endocrinologie,synthetic,fr
+je souffre d'acromégalie avec des mains et pieds qui grandissent,Endocrinologie,synthetic,fr
+j'ai un diabète insipide avec soif intense,Endocrinologie,synthetic,fr
+j'ai une insuffisance surrénalienne avec fatigue extrême,Endocrinologie,synthetic,fr
+je souffre du syndrome de Cushing avec prise de poids,Endocrinologie,synthetic,fr
+j'ai un goitre thyroïdien visible,Endocrinologie,synthetic,fr
+j'ai des crises d'hypoglycémie fréquentes,Endocrinologie,synthetic,fr
+j'ai une soif excessive et j'urine beaucoup,Endocrinologie,synthetic,fr
+j'ai une prise de poids inexpliquée avec fatigue,Endocrinologie,synthetic,fr
+je souffre d'ostéoporose due à une anomalie hormonale,Endocrinologie,synthetic,fr
+j'ai des problèmes de croissance chez mon enfant,Endocrinologie,synthetic,fr
+j'ai une calcémie très élevée,Endocrinologie,synthetic,fr
+je souffre d'un adénome hypophysaire,Endocrinologie,synthetic,fr
+j'ai des cheveux qui tombent à cause d'un problème hormonal,Endocrinologie,synthetic,fr
+j'ai un diabète gestationnel pendant ma grossesse,Endocrinologie,synthetic,fr
+je souffre d'une hyperparathyroïdie,Endocrinologie,synthetic,fr
+j'ai des troubles du métabolisme lipidique,Endocrinologie,synthetic,fr
+j'ai une neuropathie due au diabète,Endocrinologie,synthetic,fr
+j'ai des pieds diabétiques avec plaies,Endocrinologie,synthetic,fr
+ma tension thyroïdienne est anormale,Endocrinologie,synthetic,fr
+j'ai un manque de testostérone avec fatigue et dépression,Endocrinologie,synthetic,fr
+j'ai des problèmes de régulation du sucre,Endocrinologie,synthetic,fr
+j'ai une thyroïdite d'Hashimoto,Endocrinologie,synthetic,fr
+je souffre de résistance à l'insuline,Endocrinologie,synthetic,fr
+j'ai un déséquilibre hormonal depuis l'adolescence,Endocrinologie,synthetic,fr
+j'ai une hyperglycémie chronique non contrôlée,Endocrinologie,synthetic,fr
+j'ai des complications rénales liées au diabète,Endocrinologie,synthetic,fr
+j'ai une rétention d'eau inexpliquée,Endocrinologie,synthetic,fr
+سكر الدم لديّ مرتفع جداً وأشعر بتعب,Endocrinologie,synthetic,ar
+أنا مصاب بالسكري وأنسولين لم يعد يعمل جيداً,Endocrinologie,synthetic,ar
+لدي تضخم في الغدة الدرقية مع صعوبة في البلع,Endocrinologie,synthetic,ar
+أسمن دون زيادة في الأكل وأشعر بإرهاق شديد,Endocrinologie,synthetic,ar
+أنقص وزني بسرعة دون سبب مع توتر,Endocrinologie,synthetic,ar
+أعاني من هبات ساخنة وتعرق ليلي,Endocrinologie,synthetic,ar
+سكر الدم منخفض مع دوار ورعشة,Endocrinologie,synthetic,ar
+أعاني من قصور الغدة الدرقية وأشعر بتعب دائم,Endocrinologie,synthetic,ar
+أعاني من فرط نشاط الغدة الدرقية مع خفقان وخسارة وزن,Endocrinologie,synthetic,ar
+أعاني من مرض السكري من النوع الثاني غير المنضبط,Endocrinologie,synthetic,ar
+تم تشخيصي بورم في الغدة الدرقية,Endocrinologie,synthetic,ar
+لدي مشاكل هرمونية مع دورات غير منتظمة,Endocrinologie,synthetic,ar
+لدي نقص حاد في فيتامين د,Endocrinologie,synthetic,ar
+أعاني من ضخامة النهايات مع تضخم اليدين والقدمين,Endocrinologie,synthetic,ar
+لدي داء السكري الكاذب مع عطش شديد,Endocrinologie,synthetic,ar
+أعاني من قصور الغدة الكظرية مع إرهاق شديد,Endocrinologie,synthetic,ar
+أعاني من متلازمة كوشينغ مع زيادة الوزن,Endocrinologie,synthetic,ar
+لدي تضخم في الغدة الدرقية مرئي,Endocrinologie,synthetic,ar
+أعاني من نوبات انخفاض السكر المتكررة,Endocrinologie,synthetic,ar
+أشرب كميات كبيرة من الماء وأتبول كثيراً,Endocrinologie,synthetic,ar
+لدي زيادة في الوزن غير مبررة مع إرهاق,Endocrinologie,synthetic,ar
+أعاني من هشاشة العظام بسبب خلل هرموني,Endocrinologie,synthetic,ar
+طفلي لديه مشاكل في النمو,Endocrinologie,synthetic,ar
+مستوى الكالسيوم في دمي مرتفع جداً,Endocrinologie,synthetic,ar
+أعاني من ورم في الغدة النخامية,Endocrinologie,synthetic,ar
+شعري يتساقط بسبب خلل هرموني,Endocrinologie,synthetic,ar
+لدي سكري الحمل,Endocrinologie,synthetic,ar
+أعاني من فرط نشاط الغدة جار الدرقية,Endocrinologie,synthetic,ar
+لدي اضطرابات في استقلاب الدهون,Endocrinologie,synthetic,ar
+لدي اعتلال أعصاب بسبب السكري,Endocrinologie,synthetic,ar
+لدي قدم سكرية مع جروح,Endocrinologie,synthetic,ar
+مستوى هرمون الغدة الدرقية لديّ غير طبيعي,Endocrinologie,synthetic,ar
+لدي نقص في التستوستيرون مع إرهاق واكتئاب,Endocrinologie,synthetic,ar
+لدي مشاكل في تنظيم السكر,Endocrinologie,synthetic,ar
+أعاني من التهاب الغدة الدرقية هاشيموتو,Endocrinologie,synthetic,ar
+أعاني من مقاومة الأنسولين,Endocrinologie,synthetic,ar
+لدي خلل هرموني منذ المراهقة,Endocrinologie,synthetic,ar
+لدي ارتفاع مزمن في سكر الدم غير منضبط,Endocrinologie,synthetic,ar
+لدي مضاعفات كلوية مرتبطة بالسكري,Endocrinologie,synthetic,ar
+لدي احتباس مائي غير مبرر,Endocrinologie,synthetic,ar
+j'ai des brûlures en urinant depuis deux jours,Urologie,synthetic,fr
+j'ai du sang dans les urines,Urologie,synthetic,fr
+j'ai une douleur intense dans le rein qui irradie vers le bas,Urologie,synthetic,fr
+j'ai du mal à uriner et le jet est très faible,Urologie,synthetic,fr
+j'ai une envie fréquente d'uriner même la nuit,Urologie,synthetic,fr
+j'ai une infection urinaire avec fièvre élevée,Urologie,synthetic,fr
+j'ai des calculs rénaux avec douleur insupportable,Urologie,synthetic,fr
+j'ai une prostatite avec douleur au périnée,Urologie,synthetic,fr
+j'ai des fuites urinaires involontaires,Urologie,synthetic,fr
+j'ai une douleur testiculaire très intense,Urologie,synthetic,fr
+je souffre d'une hypertrophie bénigne de la prostate,Urologie,synthetic,fr
+j'ai une rétention urinaire je ne peux pas uriner,Urologie,synthetic,fr
+j'ai une infection rénale avec fièvre et frissons,Urologie,synthetic,fr
+j'ai des urines très foncées avec odeur forte,Urologie,synthetic,fr
+j'ai une douleur lombaire avec fièvre,Urologie,synthetic,fr
+je souffre d'incontinence urinaire depuis l'accouchement,Urologie,synthetic,fr
+j'ai une tumeur rénale diagnostiquée,Urologie,synthetic,fr
+j'ai des coliques néphrétiques très douloureuses,Urologie,synthetic,fr
+j'ai une cystite récurrente depuis plusieurs mois,Urologie,synthetic,fr
+j'ai une dysfonction érectile qui m'inquiète,Urologie,synthetic,fr
+j'ai une orchite avec gonflement douloureux,Urologie,synthetic,fr
+j'ai des douleurs à la miction depuis une semaine,Urologie,synthetic,fr
+j'ai un rein dilaté diagnostiqué à l'échographie,Urologie,synthetic,fr
+j'ai une énurésie nocturne chez mon enfant,Urologie,synthetic,fr
+j'ai une sténose urétrale avec difficulté à uriner,Urologie,synthetic,fr
+j'ai des urines mousseuses avec gonflement,Urologie,synthetic,fr
+je souffre d'un cancer de la prostate débutant,Urologie,synthetic,fr
+j'ai une varicocèle avec douleur au testicule,Urologie,synthetic,fr
+j'ai une pollakiurie nocturne très gênante,Urologie,synthetic,fr
+j'ai une pyélonéphrite aiguë confirmée,Urologie,synthetic,fr
+j'ai une douleur dans le flanc droit sans fièvre,Urologie,synthetic,fr
+j'ai une vessie hyperactive avec urgences,Urologie,synthetic,fr
+j'ai un calcul urinaire bloqué,Urologie,synthetic,fr
+j'ai une prostate très augmentée de volume,Urologie,synthetic,fr
+j'ai des douleurs pelviennes chroniques,Urologie,synthetic,fr
+j'ai du mal à vider complètement la vessie,Urologie,synthetic,fr
+j'ai une hématurie macroscopique soudaine,Urologie,synthetic,fr
+j'ai une cryptorchidie chez mon fils,Urologie,synthetic,fr
+j'ai des infections urinaires récurrentes chaque mois,Urologie,synthetic,fr
+j'ai une douleur rénale après avoir bu peu d'eau,Urologie,synthetic,fr
+أشعر بحرقة عند التبول منذ يومين,Urologie,synthetic,ar
+لدي دم في البول,Urologie,synthetic,ar
+لدي ألم شديد في الكلية يمتد إلى الأسفل,Urologie,synthetic,ar
+أجد صعوبة في التبول وتدفق البول ضعيف جداً,Urologie,synthetic,ar
+أشعر برغبة متكررة في التبول حتى في الليل,Urologie,synthetic,ar
+لدي التهاب في المسالك البولية مع حمى مرتفعة,Urologie,synthetic,ar
+لدي حصوات في الكلى مع ألم لا يُحتمل,Urologie,synthetic,ar
+لدي التهاب البروستات مع ألم في العجان,Urologie,synthetic,ar
+لدي تسرب بولي لا إرادي,Urologie,synthetic,ar
+لدي ألم شديد في الخصية,Urologie,synthetic,ar
+أعاني من تضخم البروستات الحميد,Urologie,synthetic,ar
+لدي احتباس بولي لا أستطيع التبول,Urologie,synthetic,ar
+لدي التهاب في الكلية مع حمى وقشعريرة,Urologie,synthetic,ar
+بولي داكن جداً ذو رائحة قوية,Urologie,synthetic,ar
+لدي ألم في أسفل الظهر مع حمى,Urologie,synthetic,ar
+أعاني من سلس البول منذ الولادة,Urologie,synthetic,ar
+تم تشخيصي بورم في الكلية,Urologie,synthetic,ar
+أعاني من مغص كلوي شديد جداً,Urologie,synthetic,ar
+أعاني من التهاب المثانة المتكرر منذ أشهر,Urologie,synthetic,ar
+لدي ضعف في الانتصاب يقلقني,Urologie,synthetic,ar
+لدي التهاب في الخصية مع تورم مؤلم,Urologie,synthetic,ar
+لدي آلام عند التبول منذ أسبوع,Urologie,synthetic,ar
+كليتي متضخمة حسب نتيجة الإيكو,Urologie,synthetic,ar
+طفلي يبلل فراشه ليلاً,Urologie,synthetic,ar
+لدي تضيق في مجرى البول مع صعوبة في التبول,Urologie,synthetic,ar
+بولي رغوي مع تورم,Urologie,synthetic,ar
+أعاني من سرطان البروستات في بداياته,Urologie,synthetic,ar
+لدي دوالي خصية مع ألم,Urologie,synthetic,ar
+أستيقظ كثيراً ليلاً للتبول,Urologie,synthetic,ar
+تم تشخيصي بالتهاب الحويضة والكلية الحاد,Urologie,synthetic,ar
+لدي ألم في الخاصرة اليمنى دون حمى,Urologie,synthetic,ar
+لدي مثانة مفرطة النشاط مع إلحاح,Urologie,synthetic,ar
+لدي حصوة بولية محتجزة,Urologie,synthetic,ar
+بروستاتي متضخمة جداً,Urologie,synthetic,ar
+أعاني من آلام حوضية مزمنة,Urologie,synthetic,ar
+أجد صعوبة في إفراغ المثانة بالكامل,Urologie,synthetic,ar
+لدي بول دموي مفاجئ,Urologie,synthetic,ar
+لدي خصية مخفية عند ابني,Urologie,synthetic,ar
+أعاني من التهابات بولية متكررة كل شهر,Urologie,synthetic,ar
+لدي ألم كلوي بعد شرب كميات قليلة من الماء,Urologie,synthetic,ar

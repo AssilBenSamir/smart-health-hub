@@ -1,0 +1,272 @@
+text,specialty,source,language
+skin dermatological symptom itching skin rash nodal skin eruptions dischromic patches,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash nodal skin eruptions dischromic patches,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching nodal skin eruptions dischromic patches,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash dischromic patches,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash nodal skin eruptions,Dermatologie,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing shivering chills watering from eyes,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom shivering chills watering from eyes,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills watering from eyes,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing shivering watering from eyes,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing shivering chills,ORL,doctor_specialist,en
+digestive gastric abdominal symptom stomach pain acidity ulcers on tongue vomiting cough chest pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom stomach pain ulcers on tongue vomiting cough chest pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom stomach pain acidity vomiting cough chest pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom stomach pain acidity ulcers on tongue cough chest pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom stomach pain acidity ulcers on tongue vomiting chest pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom stomach pain acidity ulcers on tongue vomiting cough,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom acidity ulcers on tongue vomiting cough chest pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting yellowish skin nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching yellowish skin nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting yellowish skin loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting yellowish skin nausea abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting yellowish skin nausea loss of appetite yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting yellowish skin nausea loss of appetite abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting loss of appetite abdominal pain passage of gases internal itching,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting indigestion abdominal pain passage of gases internal itching,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom indigestion loss of appetite abdominal pain passage of gases internal itching,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting indigestion loss of appetite passage of gases internal itching,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting indigestion loss of appetite abdominal pain internal itching,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting indigestion loss of appetite abdominal pain passage of gases,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting indigestion loss of appetite abdominal pain passage of gases internal itching,Gastroentérologie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle wasting patches in throat high fever extra marital contacts,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom patches in throat high fever extra marital contacts,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle wasting high fever extra marital contacts,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle wasting patches in throat extra marital contacts,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle wasting patches in throat high fever,Orthopédie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss restlessness lethargy irregular sugar level blurred and distorted vision obesity excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom weight loss restlessness lethargy irregular sugar level blurred and distorted vision obesity excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue restlessness lethargy irregular sugar level blurred and distorted vision obesity excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss lethargy irregular sugar level blurred and distorted vision obesity excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss restlessness irregular sugar level blurred and distorted vision obesity excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss restlessness lethargy blurred and distorted vision obesity excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss restlessness lethargy irregular sugar level obesity excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss restlessness lethargy irregular sugar level blurred and distorted vision excessive hunger increased appetite polyuria,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss restlessness lethargy irregular sugar level blurred and distorted vision obesity increased appetite polyuria,Endocrinologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting sunken eyes dehydration diarrhoea,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom sunken eyes dehydration diarrhoea,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting dehydration diarrhoea,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting sunken eyes diarrhoea,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting sunken eyes dehydration,Gastroentérologie,doctor_specialist,en
+respiratory lung pulmonary symptom fatigue cough high fever breathlessness family history mucoid sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom cough high fever breathlessness family history mucoid sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom fatigue high fever breathlessness family history mucoid sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom fatigue cough breathlessness family history mucoid sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom fatigue cough high fever family history mucoid sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom fatigue cough high fever breathlessness mucoid sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom fatigue cough high fever breathlessness family history,Pneumologie,doctor_specialist,en
+cardiac heart symptom headache chest pain dizziness loss of balance lack of concentration,Cardiologie,doctor_specialist,en
+cardiac heart symptom chest pain dizziness loss of balance lack of concentration,Cardiologie,doctor_specialist,en
+cardiac heart symptom headache dizziness loss of balance lack of concentration,Cardiologie,doctor_specialist,en
+cardiac heart symptom headache chest pain loss of balance lack of concentration,Cardiologie,doctor_specialist,en
+cardiac heart symptom headache chest pain dizziness lack of concentration,Cardiologie,doctor_specialist,en
+cardiac heart symptom headache chest pain dizziness loss of balance,Cardiologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion headache blurred and distorted vision excessive hunger stiff neck depression irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom indigestion headache blurred and distorted vision excessive hunger stiff neck depression irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity headache blurred and distorted vision excessive hunger stiff neck depression irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion blurred and distorted vision excessive hunger stiff neck depression irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion headache excessive hunger stiff neck depression irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion headache blurred and distorted vision stiff neck depression irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion headache blurred and distorted vision excessive hunger depression irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion headache blurred and distorted vision excessive hunger stiff neck irritability visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion headache blurred and distorted vision excessive hunger stiff neck depression visual disturbances,Neurologie,doctor_specialist,en
+neurological brain nerve symptom acidity indigestion headache blurred and distorted vision excessive hunger stiff neck depression irritability,Neurologie,doctor_specialist,en
+neurological brain nerve symptom back pain weakness in limbs neck pain dizziness loss of balance,Neurologie,doctor_specialist,en
+neurological brain nerve symptom weakness in limbs neck pain dizziness loss of balance,Neurologie,doctor_specialist,en
+neurological brain nerve symptom back pain neck pain dizziness loss of balance,Neurologie,doctor_specialist,en
+neurological brain nerve symptom back pain weakness in limbs dizziness loss of balance,Neurologie,doctor_specialist,en
+neurological brain nerve symptom back pain weakness in limbs neck pain loss of balance,Neurologie,doctor_specialist,en
+neurological brain nerve symptom back pain weakness in limbs neck pain dizziness,Neurologie,doctor_specialist,en
+neurological brain nerve symptom vomiting headache weakness of side altered sensorium,Neurologie,doctor_specialist,en
+neurological brain nerve symptom headache weakness of side altered sensorium,Neurologie,doctor_specialist,en
+neurological brain nerve symptom vomiting weakness of side altered sensorium,Neurologie,doctor_specialist,en
+neurological brain nerve symptom vomiting headache altered sensorium,Neurologie,doctor_specialist,en
+neurological brain nerve symptom vomiting headache weakness of side,Neurologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting fatigue weight loss high fever yellowish skin dark urine abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting fatigue weight loss high fever yellowish skin dark urine abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue weight loss high fever yellowish skin dark urine abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting weight loss high fever yellowish skin dark urine abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting fatigue high fever yellowish skin dark urine abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting fatigue weight loss yellowish skin dark urine abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting fatigue weight loss high fever dark urine abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting fatigue weight loss high fever yellowish skin abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching vomiting fatigue weight loss high fever yellowish skin dark urine,Gastroentérologie,doctor_specialist,en
+skin dermatological symptom itching skin rash fatigue lethargy high fever headache loss of appetite mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash fatigue lethargy high fever headache loss of appetite mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching fatigue lethargy high fever headache loss of appetite mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash lethargy high fever headache loss of appetite mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash fatigue high fever headache loss of appetite mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash fatigue lethargy headache loss of appetite mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash fatigue lethargy high fever loss of appetite mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash fatigue lethargy high fever headache mild fever swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash fatigue lethargy high fever headache loss of appetite swelled lymph nodes malaise red spots over,Dermatologie,doctor_specialist,en
+skin dermatological symptom itching skin rash fatigue lethargy high fever headache loss of appetite mild fever malaise red spots over,Dermatologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting yellowish skin dark urine nausea loss of appetite abdominal pain diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin dark urine nausea loss of appetite abdominal pain diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain yellowish skin dark urine nausea loss of appetite abdominal pain diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting dark urine nausea loss of appetite abdominal pain diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting yellowish skin nausea loss of appetite abdominal pain diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting yellowish skin dark urine loss of appetite abdominal pain diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting yellowish skin dark urine nausea abdominal pain diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting yellowish skin dark urine nausea loss of appetite diarrhoea mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting yellowish skin dark urine nausea loss of appetite abdominal pain mild fever yellowing of eyes muscle pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue lethargy yellowish skin dark urine loss of appetite abdominal pain yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom fatigue lethargy yellowish skin dark urine loss of appetite abdominal pain yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching lethargy yellowish skin dark urine loss of appetite abdominal pain yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue yellowish skin dark urine loss of appetite abdominal pain yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue lethargy dark urine loss of appetite abdominal pain yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue lethargy yellowish skin loss of appetite abdominal pain yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue lethargy yellowish skin dark urine abdominal pain yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue lethargy yellowish skin dark urine loss of appetite yellow urine yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom itching fatigue lethargy yellowish skin dark urine loss of appetite abdominal pain yellowing of eyes malaise receiving transfusion receiving unsterile injections,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom fatigue yellowish skin nausea loss of appetite family history,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom fatigue yellowish skin nausea loss of appetite yellowing of eyes family history,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom yellowish skin nausea loss of appetite yellowing of eyes family history,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom fatigue nausea loss of appetite yellowing of eyes family history,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom fatigue yellowish skin loss of appetite yellowing of eyes family history,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom fatigue yellowish skin nausea yellowing of eyes family history,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom fatigue yellowish skin nausea loss of appetite yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting fatigue yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain fatigue yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue dark urine nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue yellowish skin nausea loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue yellowish skin dark urine loss of appetite abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue yellowish skin dark urine nausea abdominal pain yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue yellowish skin dark urine nausea loss of appetite yellowing of eyes,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue yellowish skin dark urine nausea loss of appetite abdominal pain,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue high fever yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue high fever yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting fatigue high fever yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain fatigue high fever yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting high fever yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue yellowish skin dark urine nausea loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue high fever dark urine nausea loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue high fever yellowish skin nausea loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom joint pain vomiting fatigue high fever yellowish skin dark urine loss of appetite abdominal pain yellowing of eyes acute liver failure coma stomach bleeding,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin abdominal pain swelling of stomach distention of abdomen history of alcohol consumption fluid overload,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom yellowish skin abdominal pain swelling of stomach distention of abdomen history of alcohol consumption fluid overload,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting abdominal pain swelling of stomach distention of abdomen history of alcohol consumption fluid overload,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin swelling of stomach distention of abdomen history of alcohol consumption fluid overload,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin abdominal pain distention of abdomen history of alcohol consumption fluid overload,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin abdominal pain swelling of stomach history of alcohol consumption fluid overload,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin abdominal pain swelling of stomach distention of abdomen fluid overload,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom vomiting yellowish skin abdominal pain swelling of stomach distention of abdomen history of alcohol consumption,Gastroentérologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills vomiting fatigue weight loss cough high fever breathlessness sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom vomiting fatigue weight loss cough high fever breathlessness sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue weight loss cough high fever breathlessness sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills vomiting weight loss cough high fever breathlessness sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills vomiting fatigue cough high fever breathlessness sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills vomiting fatigue weight loss high fever breathlessness sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills vomiting fatigue weight loss cough breathlessness sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills vomiting fatigue weight loss cough high fever sweating loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills vomiting fatigue weight loss cough high fever breathlessness loss of appetite mild fever yellowing of eyes swelled lymph nodes malaise phlegm chest pain in sputum,Pneumologie,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills fatigue cough high fever headache swelled lymph nodes malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom chills fatigue cough high fever headache swelled lymph nodes malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing fatigue cough high fever headache swelled lymph nodes malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills cough high fever headache swelled lymph nodes malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills fatigue high fever headache swelled lymph nodes malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills fatigue cough headache swelled lymph nodes malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills fatigue cough high fever swelled lymph nodes malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills fatigue cough high fever headache malaise phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom continuous sneezing chills fatigue cough high fever headache swelled lymph nodes phlegm throat irritation redness of eyes sinus pressure runny nose congestion chest pain loss of smell muscle pain,ORL,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue cough high fever breathlessness sweating malaise chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue cough high fever breathlessness sweating malaise phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom fatigue cough high fever breathlessness sweating malaise phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills cough high fever breathlessness sweating malaise phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue high fever breathlessness sweating malaise phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue cough breathlessness sweating malaise phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue cough high fever sweating malaise phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue cough high fever breathlessness malaise phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+respiratory lung pulmonary symptom chills fatigue cough high fever breathlessness sweating phlegm chest pain fast heart rate rusty sputum,Pneumologie,doctor_specialist,en
+digestive gastric abdominal symptom constipation pain during bowel movements pain in anal region bloody stool irritation in anus,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom pain during bowel movements pain in anal region bloody stool irritation in anus,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom constipation pain in anal region bloody stool irritation in anus,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom constipation pain during bowel movements bloody stool irritation in anus,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom constipation pain during bowel movements pain in anal region irritation in anus,Gastroentérologie,doctor_specialist,en
+digestive gastric abdominal symptom constipation pain during bowel movements pain in anal region bloody stool,Gastroentérologie,doctor_specialist,en
+cardiac heart symptom vomiting breathlessness sweating chest pain,Cardiologie,doctor_specialist,en
+cardiac heart symptom breathlessness sweating chest pain,Cardiologie,doctor_specialist,en
+cardiac heart symptom vomiting sweating chest pain,Cardiologie,doctor_specialist,en
+cardiac heart symptom vomiting breathlessness chest pain,Cardiologie,doctor_specialist,en
+cardiac heart symptom vomiting breathlessness sweating,Cardiologie,doctor_specialist,en
+cardiac heart symptom fatigue cramps bruising obesity swollen legs swollen vessels prominent veins on calf,Cardiologie,doctor_specialist,en
+cardiac heart symptom cramps bruising obesity swollen legs swollen vessels prominent veins on calf,Cardiologie,doctor_specialist,en
+cardiac heart symptom fatigue bruising obesity swollen legs swollen vessels prominent veins on calf,Cardiologie,doctor_specialist,en
+cardiac heart symptom fatigue cramps obesity swollen legs swollen vessels prominent veins on calf,Cardiologie,doctor_specialist,en
+cardiac heart symptom fatigue cramps bruising swollen legs swollen vessels prominent veins on calf,Cardiologie,doctor_specialist,en
+cardiac heart symptom fatigue cramps bruising obesity swollen vessels prominent veins on calf,Cardiologie,doctor_specialist,en
+cardiac heart symptom fatigue cramps bruising obesity swollen legs prominent veins on calf,Cardiologie,doctor_specialist,en
+cardiac heart symptom fatigue cramps bruising obesity swollen legs swollen vessels,Cardiologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight gain cold hands and feets mood swings lethargy dizziness puffy face and eyes enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom weight gain cold hands and feets mood swings lethargy dizziness puffy face and eyes enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue cold hands and feets mood swings lethargy dizziness puffy face and eyes enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight gain mood swings lethargy dizziness puffy face and eyes enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight gain cold hands and feets lethargy dizziness puffy face and eyes enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight gain cold hands and feets mood swings dizziness puffy face and eyes enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight gain cold hands and feets mood swings lethargy puffy face and eyes enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight gain cold hands and feets mood swings lethargy dizziness enlarged thyroid brittle nails swollen extremeties depression irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue mood swings weight loss restlessness sweating diarrhoea fast heart rate excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom mood swings weight loss restlessness sweating diarrhoea fast heart rate excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue weight loss restlessness sweating diarrhoea fast heart rate excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue mood swings restlessness sweating diarrhoea fast heart rate excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue mood swings weight loss sweating diarrhoea fast heart rate excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue mood swings weight loss restlessness diarrhoea fast heart rate excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue mood swings weight loss restlessness sweating fast heart rate excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue mood swings weight loss restlessness sweating diarrhoea excessive hunger muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue mood swings weight loss restlessness sweating diarrhoea fast heart rate muscle weakness irritability abnormal menstruation,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting fatigue anxiety sweating headache nausea blurred and distorted vision excessive hunger slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting fatigue anxiety sweating headache nausea blurred and distorted vision excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom fatigue anxiety sweating headache nausea blurred and distorted vision excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting anxiety sweating headache nausea blurred and distorted vision excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting fatigue sweating headache nausea blurred and distorted vision excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting fatigue anxiety headache nausea blurred and distorted vision excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting fatigue anxiety sweating nausea blurred and distorted vision excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting fatigue anxiety sweating headache blurred and distorted vision excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+hormonal endocrine metabolic symptom vomiting fatigue anxiety sweating headache nausea excessive hunger drying and tingling lips slurred speech irritability palpitations,Endocrinologie,doctor_specialist,en
+bone joint musculoskeletal symptom joint pain neck pain knee pain hip joint pain swelling joints painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom neck pain knee pain hip joint pain swelling joints painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom joint pain knee pain hip joint pain swelling joints painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom joint pain neck pain hip joint pain swelling joints painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom joint pain neck pain knee pain swelling joints painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom joint pain neck pain knee pain hip joint pain painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom joint pain neck pain knee pain hip joint pain swelling joints,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle weakness stiff neck swelling joints movement stiffness painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom stiff neck swelling joints movement stiffness painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle weakness swelling joints movement stiffness painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle weakness stiff neck movement stiffness painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle weakness stiff neck swelling joints painful walking,Orthopédie,doctor_specialist,en
+bone joint musculoskeletal symptom muscle weakness stiff neck swelling joints movement stiffness,Orthopédie,doctor_specialist,en
+ear nose throat otolaryngology symptom vomiting headache nausea spinning movements loss of balance unsteadiness,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom headache nausea spinning movements loss of balance unsteadiness,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom vomiting nausea spinning movements loss of balance unsteadiness,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom vomiting headache spinning movements loss of balance unsteadiness,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom vomiting headache nausea loss of balance unsteadiness,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom vomiting headache nausea spinning movements unsteadiness,ORL,doctor_specialist,en
+ear nose throat otolaryngology symptom vomiting headache nausea spinning movements loss of balance,ORL,doctor_specialist,en
+skin dermatological symptom skin rash pus filled pimples blackheads scurring,Dermatologie,doctor_specialist,en
+skin dermatological symptom pus filled pimples blackheads scurring,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash blackheads scurring,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash pus filled pimples scurring,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash pus filled pimples blackheads,Dermatologie,doctor_specialist,en
+female reproductive gynecological symptom burning micturition bladder discomfort foul smell of urine continuous feel of urine,Gynécologie,doctor_specialist,en
+female reproductive gynecological symptom bladder discomfort foul smell of urine continuous feel of urine,Gynécologie,doctor_specialist,en
+female reproductive gynecological symptom burning micturition foul smell of urine continuous feel of urine,Gynécologie,doctor_specialist,en
+female reproductive gynecological symptom burning micturition bladder discomfort continuous feel of urine,Gynécologie,doctor_specialist,en
+female reproductive gynecological symptom burning micturition bladder discomfort foul smell of urine,Gynécologie,doctor_specialist,en
+skin dermatological symptom skin rash joint pain skin peeling silver like dusting small dents in nails inflammatory nails,Dermatologie,doctor_specialist,en
+skin dermatological symptom joint pain skin peeling silver like dusting small dents in nails inflammatory nails,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash skin peeling silver like dusting small dents in nails inflammatory nails,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash joint pain silver like dusting small dents in nails inflammatory nails,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash joint pain skin peeling small dents in nails inflammatory nails,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash joint pain skin peeling silver like dusting inflammatory nails,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash joint pain skin peeling silver like dusting small dents in nails,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash high fever blister red sore nose yellow crust ooze,Dermatologie,doctor_specialist,en
+skin dermatological symptom high fever blister red sore nose yellow crust ooze,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash blister red sore nose yellow crust ooze,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash high fever red sore nose yellow crust ooze,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash high fever blister yellow crust ooze,Dermatologie,doctor_specialist,en
+skin dermatological symptom skin rash high fever blister red sore nose,Dermatologie,doctor_specialist,en

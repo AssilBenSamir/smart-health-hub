@@ -1,0 +1,376 @@
+text,specialty,source,language
+je me sens très déprimé depuis plusieurs semaines,Psychiatrie,synthetic,fr
+j'ai des pensées sombres que je n'arrive pas à contrôler,Psychiatrie,synthetic,fr
+je n'arrive plus à dormir tellement j'ai d'angoisses la nuit,Psychiatrie,synthetic,fr
+je pleure tout le temps sans savoir pourquoi,Psychiatrie,synthetic,fr
+j'ai l'impression que ma vie ne vaut rien,Psychiatrie,synthetic,fr
+je fais des crises de panique dans les endroits publics,Psychiatrie,synthetic,fr
+j'entends des voix dans ma tête qui me parlent,Psychiatrie,synthetic,fr
+je suis épuisé mais je ne dors pas du tout,Psychiatrie,synthetic,fr
+j'ai peur de tout et je n'ose plus sortir de chez moi,Psychiatrie,synthetic,fr
+je me sens complètement vide intérieurement,Psychiatrie,synthetic,fr
+j'ai des hallucinations la nuit ça me fait très peur,Psychiatrie,synthetic,fr
+je consomme de l'alcool tous les jours pour oublier,Psychiatrie,synthetic,fr
+j'ai des troubles de l'alimentation je ne mange plus rien,Psychiatrie,synthetic,fr
+je me fais du mal moi même quand je suis très stressé,Psychiatrie,synthetic,fr
+j'ai des pensées suicidaires depuis quelques jours,Psychiatrie,synthetic,fr
+je souffre d'anxiété sévère qui m'empêche de travailler,Psychiatrie,synthetic,fr
+j'ai vécu un traumatisme et je fais des cauchemars chaque nuit,Psychiatrie,synthetic,fr
+je suis bipolaire et je n'arrive plus à gérer mes émotions,Psychiatrie,synthetic,fr
+j'ai une phobie des espaces fermés ça me paralyse complètement,Psychiatrie,synthetic,fr
+je me sens persécuté tout le monde veut me faire du mal,Psychiatrie,synthetic,fr
+je n'arrive plus à me concentrer sur quoi que ce soit,Psychiatrie,synthetic,fr
+je souffre de TOC mes gestes répétitifs ruinent ma vie,Psychiatrie,synthetic,fr
+je suis dépendant aux médicaments et je veux arrêter,Psychiatrie,synthetic,fr
+j'ai des accès de colère violents que je ne contrôle pas,Psychiatrie,synthetic,fr
+je me sens complètement isolé personne ne me comprend,Psychiatrie,synthetic,fr
+j'ai du mal à établir des relations sociales normales,Psychiatrie,synthetic,fr
+j'ai perdu tout intérêt pour les activités que j'aimais,Psychiatrie,synthetic,fr
+je souffre de stress post-traumatique après un accident grave,Psychiatrie,synthetic,fr
+mes troubles anxieux m'empêchent de prendre l'avion,Psychiatrie,synthetic,fr
+je ressens une tristesse profonde depuis la mort de mon proche,Psychiatrie,synthetic,fr
+j'ai des épisodes de dissociation je ne sais plus qui je suis,Psychiatrie,synthetic,fr
+je souffre de troubles du comportement alimentaire depuis l'adolescence,Psychiatrie,synthetic,fr
+j'ai une dépression post-partum très sévère,Psychiatrie,synthetic,fr
+je suis schizophrène et mes médicaments ne fonctionnent plus,Psychiatrie,synthetic,fr
+j'ai des crises d'angoisse avec palpitations et difficultés à respirer,Psychiatrie,synthetic,fr
+je souffre d'insomnie chronique depuis un an,Psychiatrie,synthetic,fr
+je me sens constamment surveillé et espionné,Psychiatrie,synthetic,fr
+j'ai perdu le goût de vivre depuis mon licenciement,Psychiatrie,synthetic,fr
+je souffre de burnout total je ne peux plus travailler,Psychiatrie,synthetic,fr
+mes troubles de la personnalité affectent toutes mes relations,Psychiatrie,synthetic,fr
+j'ai une addiction aux jeux vidéo qui détruit ma vie sociale,Psychiatrie,synthetic,fr
+je ressens une anxiété permanente sans raison apparente,Psychiatrie,synthetic,fr
+j'ai des flashbacks très intenses de mon enfance difficile,Psychiatrie,synthetic,fr
+je souffre d'hyperactivité et j'ai du mal à me concentrer au travail,Psychiatrie,synthetic,fr
+j'ai des pensées obsessionnelles que je n'arrive pas à chasser,Psychiatrie,synthetic,fr
+je pleure sans raison plusieurs fois par jour,Psychiatrie,synthetic,fr
+j'ai peur de mourir constamment même quand je vais bien,Psychiatrie,synthetic,fr
+je souffre de dépression saisonnière chaque hiver,Psychiatrie,synthetic,fr
+j'ai des difficultés à gérer mes émotions depuis toujours,Psychiatrie,synthetic,fr
+je ressens une fatigue mentale extrême depuis des mois,Psychiatrie,synthetic,fr
+أعاني من اكتئاب شديد منذ عدة أسابيع ولا أستطيع النهوض من الفراش,Psychiatrie,synthetic,ar
+لدي أفكار سوداء لا أستطيع السيطرة عليها,Psychiatrie,synthetic,ar
+لا أستطيع النوم بسبب القلق الشديد الذي أشعر به كل ليلة,Psychiatrie,synthetic,ar
+أبكي طوال الوقت دون أن أعرف السبب,Psychiatrie,synthetic,ar
+أشعر أن حياتي لا قيمة لها وأفكر في إنهائها,Psychiatrie,synthetic,ar
+أعاني من نوبات هلع في الأماكن العامة,Psychiatrie,synthetic,ar
+أسمع أصواتاً في رأسي تتحدث إليّ,Psychiatrie,synthetic,ar
+أنا مرهق جداً لكنني لا أنام على الإطلاق,Psychiatrie,synthetic,ar
+أخاف من كل شيء ولا أجرؤ على الخروج من المنزل,Psychiatrie,synthetic,ar
+أشعر بفراغ داخلي تام لا يمكن وصفه,Psychiatrie,synthetic,ar
+أعاني من هلوسات ليلية تخيفني جداً,Psychiatrie,synthetic,ar
+أتناول الكحول يومياً لأنسى مشاكلي,Psychiatrie,synthetic,ar
+أعاني من اضطرابات في الأكل ولا آكل منذ أيام,Psychiatrie,synthetic,ar
+أؤذي نفسي عندما أكون في ضغط شديد,Psychiatrie,synthetic,ar
+راودتني أفكار انتحارية في الأيام الأخيرة,Psychiatrie,synthetic,ar
+أعاني من قلق حاد يمنعني من العمل,Psychiatrie,synthetic,ar
+مررت بصدمة نفسية وأعاني من كوابيس كل ليلة,Psychiatrie,synthetic,ar
+أعاني من اضطراب ثنائي القطب ولا أستطيع التحكم في مشاعري,Psychiatrie,synthetic,ar
+لدي رهاب الأماكن المغلقة يشلني تماماً,Psychiatrie,synthetic,ar
+أشعر أن الجميع يراقبني ويريد إيذائي,Psychiatrie,synthetic,ar
+لا أستطيع التركيز على أي شيء منذ فترة طويلة,Psychiatrie,synthetic,ar
+أعاني من الوسواس القهري وتصرفاتي المتكررة تدمر حياتي,Psychiatrie,synthetic,ar
+أنا مدمن على الأدوية المهدئة وأريد الإقلاع عنها,Psychiatrie,synthetic,ar
+أعاني من نوبات غضب عنيفة لا أتحكم فيها,Psychiatrie,synthetic,ar
+أشعر بالعزلة التامة ولا أحد يفهمني,Psychiatrie,synthetic,ar
+فقدت كل اهتمام بالأنشطة التي كنت أحبها سابقاً,Psychiatrie,synthetic,ar
+أعاني من اضطراب ما بعد الصدمة بعد حادث خطير,Psychiatrie,synthetic,ar
+اكتئابي الموسمي يشتد كل شتاء ولا أعرف كيف أتعامل معه,Psychiatrie,synthetic,ar
+أعاني من الإرهاق النفسي الكامل ولا أستطيع العمل,Psychiatrie,synthetic,ar
+فقدت الرغبة في الحياة منذ وفاة شخص عزيز عليّ,Psychiatrie,synthetic,ar
+أعاني من فرط الحركة وصعوبة التركيز في العمل,Psychiatrie,synthetic,ar
+أعاني من اكتئاب ما بعد الولادة بشكل حاد,Psychiatrie,synthetic,ar
+أفكاري الوسواسية لا تتركني أرتاح,Psychiatrie,synthetic,ar
+أشعر بالخوف الدائم من الموت حتى عندما أكون بصحة جيدة,Psychiatrie,synthetic,ar
+أعاني من صعوبة في إدارة مشاعري منذ الصغر,Psychiatrie,synthetic,ar
+أعاني من إرهاق ذهني شديد لا ينتهي منذ أشهر,Psychiatrie,synthetic,ar
+ذكريات طفولتي الصعبة تعود إليّ بشكل مفاجئ,Psychiatrie,synthetic,ar
+لا أستطيع بناء علاقات اجتماعية طبيعية,Psychiatrie,synthetic,ar
+أعاني من انفصام في الشخصية وأدويتي لا تعمل,Psychiatrie,synthetic,ar
+أعاني من حالة إرهاق وظيفي تامة,Psychiatrie,synthetic,ar
+i have been feeling very depressed for weeks and cannot get out of bed,Psychiatrie,synthetic,en
+i have dark thoughts i cannot control,Psychiatrie,synthetic,en
+i cannot sleep because of severe anxiety every night,Psychiatrie,synthetic,en
+i cry all the time without knowing why,Psychiatrie,synthetic,en
+i feel like my life has no value,Psychiatrie,synthetic,en
+i have panic attacks in public places,Psychiatrie,synthetic,en
+i hear voices in my head talking to me,Psychiatrie,synthetic,en
+i am exhausted but cannot sleep at all,Psychiatrie,synthetic,en
+i am afraid of everything and cannot leave my house,Psychiatrie,synthetic,en
+i feel completely empty inside,Psychiatrie,synthetic,en
+i have nighttime hallucinations that scare me a lot,Psychiatrie,synthetic,en
+i drink alcohol every day to forget my problems,Psychiatrie,synthetic,en
+i have eating disorders and have not eaten in days,Psychiatrie,synthetic,en
+i hurt myself when i am under severe stress,Psychiatrie,synthetic,en
+i have had suicidal thoughts in the last few days,Psychiatrie,synthetic,en
+i suffer from severe anxiety that prevents me from working,Psychiatrie,synthetic,en
+i went through trauma and have nightmares every night,Psychiatrie,synthetic,en
+i am bipolar and cannot manage my emotions anymore,Psychiatrie,synthetic,en
+i have claustrophobia that completely paralyzes me,Psychiatrie,synthetic,en
+i feel like everyone is watching and wants to harm me,Psychiatrie,synthetic,en
+i cannot concentrate on anything for a long time,Psychiatrie,synthetic,en
+i suffer from OCD and my repetitive behaviors are ruining my life,Psychiatrie,synthetic,en
+i am addicted to sedatives and want to stop,Psychiatrie,synthetic,en
+i have violent anger attacks i cannot control,Psychiatrie,synthetic,en
+i feel completely isolated and no one understands me,Psychiatrie,synthetic,en
+i lost interest in activities i used to enjoy,Psychiatrie,synthetic,en
+i suffer from PTSD after a serious accident,Psychiatrie,synthetic,en
+i suffer from severe postpartum depression,Psychiatrie,synthetic,en
+my obsessive thoughts never let me rest,Psychiatrie,synthetic,en
+i have a constant fear of dying even when i feel fine,Psychiatrie,synthetic,en
+i have seasonal depression every winter,Psychiatrie,synthetic,en
+i feel complete mental exhaustion that never ends,Psychiatrie,synthetic,en
+flashbacks from my difficult childhood come suddenly,Psychiatrie,synthetic,en
+i have difficulty managing my emotions since childhood,Psychiatrie,synthetic,en
+i have schizophrenia and my medication is not working,Psychiatrie,synthetic,en
+j'ai des douleurs pelviennes intenses depuis plusieurs jours,Gynécologie,synthetic,fr
+mes règles sont très irrégulières et extrêmement douloureuses,Gynécologie,synthetic,fr
+j'ai des pertes vaginales anormales avec une mauvaise odeur,Gynécologie,synthetic,fr
+je suis enceinte et j'ai des saignements qui m'inquiètent,Gynécologie,synthetic,fr
+j'ai une boule dans le sein qui me fait peur,Gynécologie,synthetic,fr
+je souffre de règles très abondantes qui durent longtemps,Gynécologie,synthetic,fr
+j'ai des douleurs lors des rapports sexuels,Gynécologie,synthetic,fr
+je n'ai pas eu mes règles depuis trois mois,Gynécologie,synthetic,fr
+j'ai des brûlures intimes et des démangeaisons intenses,Gynécologie,synthetic,fr
+je pense être enceinte mais le test est négatif,Gynécologie,synthetic,fr
+j'ai des kystes aux ovaires diagnostiqués récemment,Gynécologie,synthetic,fr
+je souffre d'endométriose et les douleurs sont insupportables,Gynécologie,synthetic,fr
+j'ai des symptômes de ménopause précoce à 38 ans,Gynécologie,synthetic,fr
+je saigne entre mes règles ce qui m'inquiète beaucoup,Gynécologie,synthetic,fr
+j'ai des pertes blanches épaisses avec des démangeaisons,Gynécologie,synthetic,fr
+je ressens des douleurs au bas du ventre qui irradient vers le dos,Gynécologie,synthetic,fr
+j'ai des fibromes utérins et je cherche un traitement,Gynécologie,synthetic,fr
+ma grossesse est à risque et j'ai besoin d'un suivi,Gynécologie,synthetic,fr
+j'ai fait une fausse couche et j'ai encore des douleurs,Gynécologie,synthetic,fr
+je souffre du syndrome des ovaires polykystiques,Gynécologie,synthetic,fr
+j'ai des bouffées de chaleur et des sueurs nocturnes,Gynécologie,synthetic,fr
+mes seins sont très douloureux avant mes règles,Gynécologie,synthetic,fr
+j'ai une infection vaginale récurrente depuis plusieurs mois,Gynécologie,synthetic,fr
+je ressens une pression au niveau du bassin depuis quelques jours,Gynécologie,synthetic,fr
+j'ai des contractions avant terme et je suis inquiète,Gynécologie,synthetic,fr
+je n'arrive pas à tomber enceinte depuis deux ans,Gynécologie,synthetic,fr
+j'ai des vertiges et des nausées depuis le début de ma grossesse,Gynécologie,synthetic,fr
+mes règles ont complètement disparu depuis le stress,Gynécologie,synthetic,fr
+j'ai une douleur aiguë à l'ovaire droit depuis ce matin,Gynécologie,synthetic,fr
+je souffre de prolapsus utérin avec une sensation de pesanteur,Gynécologie,synthetic,fr
+j'ai des douleurs au sein avec un écoulement inhabituel,Gynécologie,synthetic,fr
+je ressens des brûlures intimes après chaque rapport,Gynécologie,synthetic,fr
+j'ai des cycles très courts de moins de vingt jours,Gynécologie,synthetic,fr
+je suis ménopausée et je souffre de sécheresse vaginale,Gynécologie,synthetic,fr
+j'ai une grossesse extra-utérine suspectée,Gynécologie,synthetic,fr
+mes pertes sont verdâtres avec des démangeaisons et brûlures,Gynécologie,synthetic,fr
+j'ai un retard de règles avec des douleurs abdominales,Gynécologie,synthetic,fr
+je souffre de vulvodynie douleurs chroniques au niveau des parties intimes,Gynécologie,synthetic,fr
+j'ai des métrorragies depuis plusieurs semaines,Gynécologie,synthetic,fr
+je suis enceinte de sept mois et j'ai des oedèmes aux pieds,Gynécologie,synthetic,fr
+mon frottis cervical est anormal et j'attends les résultats,Gynécologie,synthetic,fr
+j'ai des douleurs pelviennes chroniques qui affectent ma vie quotidienne,Gynécologie,synthetic,fr
+je saigne abondamment après l'accouchement,Gynécologie,synthetic,fr
+j'ai une torsion d'ovaire suspectée avec une douleur très aiguë,Gynécologie,synthetic,fr
+je souffre de dysménorrhée sévère depuis l'adolescence,Gynécologie,synthetic,fr
+j'ai des pertes rosées entre mes cycles,Gynécologie,synthetic,fr
+je ressens une lourdeur pelvienne permanente,Gynécologie,synthetic,fr
+j'ai un col de l'utérus sensible avec saignements au contact,Gynécologie,synthetic,fr
+mes symptômes prémenstruels sont très sévères,Gynécologie,synthetic,fr
+j'ai des douleurs à l'abdomen depuis le début de ma grossesse,Gynécologie,synthetic,fr
+أعاني من آلام في منطقة الحوض منذ عدة أيام,Gynécologie,synthetic,ar
+دورتي الشهرية غير منتظمة ومؤلمة جداً,Gynécologie,synthetic,ar
+لدي إفرازات مهبلية غير طبيعية ذات رائحة كريهة,Gynécologie,synthetic,ar
+أنا حامل وأعاني من نزيف يقلقني,Gynécologie,synthetic,ar
+لاحظت كتلة في صدري وأنا خائفة,Gynécologie,synthetic,ar
+أعاني من حيض غزير يستمر لفترة طويلة,Gynécologie,synthetic,ar
+أشعر بألم أثناء العلاقة الزوجية,Gynécologie,synthetic,ar
+لم تأتِ دورتي الشهرية منذ ثلاثة أشهر,Gynécologie,synthetic,ar
+أعاني من حرقة وحكة شديدة في المنطقة الحميمة,Gynécologie,synthetic,ar
+أعتقد أنني حامل لكن الاختبار سلبي,Gynécologie,synthetic,ar
+اكتُشف لديّ كيس على المبيض مؤخراً,Gynécologie,synthetic,ar
+أعاني من انتباذ بطاني رحمي والآلام لا تُحتمل,Gynécologie,synthetic,ar
+لديّ أعراض انقطاع الطمث المبكر في سن الثامنة والثلاثين,Gynécologie,synthetic,ar
+أنزف بين الدورات الشهرية وهذا يقلقني كثيراً,Gynécologie,synthetic,ar
+لديّ إفرازات بيضاء كثيفة مع حكة شديدة,Gynécologie,synthetic,ar
+أشعر بآلام في أسفل البطن تمتد إلى الظهر,Gynécologie,synthetic,ar
+لديّ أورام ليفية رحمية وأبحث عن علاج,Gynécologie,synthetic,ar
+حملي محفوف بالمخاطر وأحتاج إلى متابعة مستمرة,Gynécologie,synthetic,ar
+أجهضت ولا أزال أعاني من آلام,Gynécologie,synthetic,ar
+أعاني من متلازمة تكيس المبايض,Gynécologie,synthetic,ar
+أعاني من هبات ساخنة وتعرق ليلي مزعج,Gynécologie,synthetic,ar
+ثدياي مؤلمان جداً قبل الدورة الشهرية,Gynécologie,synthetic,ar
+لدي التهاب مهبلي متكرر منذ عدة أشهر,Gynécologie,synthetic,ar
+أشعر بضغط في منطقة الحوض منذ أيام,Gynécologie,synthetic,ar
+لديّ تقلصات قبل الأوان وأنا قلقة جداً,Gynécologie,synthetic,ar
+لا أستطيع الحمل منذ عامين رغم محاولاتي,Gynécologie,synthetic,ar
+أعاني من دوار وغثيان منذ بداية حملي,Gynécologie,synthetic,ar
+دورتي الشهرية توقفت بسبب الضغط النفسي,Gynécologie,synthetic,ar
+أشعر بألم حاد في المبيض الأيمن منذ الصباح,Gynécologie,synthetic,ar
+أعاني من هبوط الرحم مع إحساس بالثقل,Gynécologie,synthetic,ar
+لديّ ألم في الثدي مع إفرازات غير طبيعية,Gynécologie,synthetic,ar
+أشعر بحرقة حميمة بعد كل علاقة زوجية,Gynécologie,synthetic,ar
+دوراتي الشهرية قصيرة جداً أقل من عشرين يوماً,Gynécologie,synthetic,ar
+وصلت لسن اليأس وأعاني من جفاف مهبلي,Gynécologie,synthetic,ar
+يُشتبه في أن لديّ حملاً خارج الرحم,Gynécologie,synthetic,ar
+إفرازاتي خضراء اللون مع حكة وحرقة شديدة,Gynécologie,synthetic,ar
+تأخرت دورتي مع آلام في البطن,Gynécologie,synthetic,ar
+أعاني من نزيف مهبلي منذ عدة أسابيع,Gynécologie,synthetic,ar
+أنا في الشهر السابع من الحمل ولديّ تورم في القدمين,Gynécologie,synthetic,ar
+نتيجة مسحة عنق الرحم غير طبيعية وأنا في انتظار التفسير,Gynécologie,synthetic,ar
+i have intense pelvic pain for several days,Gynécologie,synthetic,en
+my periods are very irregular and extremely painful,Gynécologie,synthetic,en
+i have abnormal vaginal discharge with a bad smell,Gynécologie,synthetic,en
+i am pregnant and having bleeding that worries me,Gynécologie,synthetic,en
+i found a lump in my breast and i am scared,Gynécologie,synthetic,en
+i suffer from very heavy periods that last a long time,Gynécologie,synthetic,en
+i feel pain during intercourse,Gynécologie,synthetic,en
+i have not had my period for three months,Gynécologie,synthetic,en
+i have intimate burning and intense itching,Gynécologie,synthetic,en
+i think i am pregnant but the test is negative,Gynécologie,synthetic,en
+ovarian cysts were recently diagnosed,Gynécologie,synthetic,en
+i suffer from endometriosis and the pain is unbearable,Gynécologie,synthetic,en
+i have early menopause symptoms at age 38,Gynécologie,synthetic,en
+i am bleeding between periods which worries me a lot,Gynécologie,synthetic,en
+i have thick white discharge with severe itching,Gynécologie,synthetic,en
+i feel pain in my lower abdomen radiating to my back,Gynécologie,synthetic,en
+i have uterine fibroids and i am looking for treatment,Gynécologie,synthetic,en
+my pregnancy is high risk and i need close monitoring,Gynécologie,synthetic,en
+i had a miscarriage and still have pain,Gynécologie,synthetic,en
+i suffer from polycystic ovary syndrome,Gynécologie,synthetic,en
+i have hot flashes and night sweats,Gynécologie,synthetic,en
+my breasts are very painful before my period,Gynécologie,synthetic,en
+i have a recurrent vaginal infection for several months,Gynécologie,synthetic,en
+i feel pelvic pressure for the past few days,Gynécologie,synthetic,en
+i have premature contractions and i am worried,Gynécologie,synthetic,en
+i have been unable to get pregnant for two years,Gynécologie,synthetic,en
+i have dizziness and nausea since the start of my pregnancy,Gynécologie,synthetic,en
+my periods stopped completely due to stress,Gynécologie,synthetic,en
+i have sharp pain in my right ovary since this morning,Gynécologie,synthetic,en
+i suffer from uterine prolapse with a heaviness feeling,Gynécologie,synthetic,en
+i have breast pain with unusual discharge,Gynécologie,synthetic,en
+i feel burning in my intimate area after every intercourse,Gynécologie,synthetic,en
+my cycles are very short less than twenty days,Gynécologie,synthetic,en
+i am menopausal and suffer from vaginal dryness,Gynécologie,synthetic,en
+i suspect an ectopic pregnancy,Gynécologie,synthetic,en
+j'ai mal à la gorge depuis plusieurs jours et j'ai du mal à avaler,ORL,synthetic,fr
+j'ai une douleur intense dans l'oreille droite depuis hier,ORL,synthetic,fr
+j'ai le nez bouché depuis deux semaines et je n'arrive plus à respirer,ORL,synthetic,fr
+j'ai perdu ma voix depuis trois jours,ORL,synthetic,fr
+j'entends un sifflement constant dans les oreilles,ORL,synthetic,fr
+j'ai des saignements de nez fréquents sans raison,ORL,synthetic,fr
+j'ai une perte auditive progressive depuis quelques mois,ORL,synthetic,fr
+j'ai des vertiges intenses qui durent plusieurs minutes,ORL,synthetic,fr
+j'ai des difficultés à avaler et une sensation de boule dans la gorge,ORL,synthetic,fr
+mon enfant a mal aux oreilles et fait de la fièvre,ORL,synthetic,fr
+j'ai des maux de tête avec un écoulement nasal jaune verdâtre,ORL,synthetic,fr
+j'ai une sinusite chronique très douloureuse,ORL,synthetic,fr
+j'ai des ronflements très forts qui gênent mon sommeil,ORL,synthetic,fr
+j'ai une enflure du côté du cou qui grossit,ORL,synthetic,fr
+j'ai des douleurs à la mâchoire et aux oreilles en même temps,ORL,synthetic,fr
+je souffre d'acouphènes qui m'empêchent de dormir,ORL,synthetic,fr
+j'ai une angine avec des plaques blanches dans la gorge,ORL,synthetic,fr
+j'ai le nez qui coule constamment et des éternuements fréquents,ORL,synthetic,fr
+j'ai perdu l'odorat complètement depuis une semaine,ORL,synthetic,fr
+j'ai une bosse sur le côté du cou depuis quelques semaines,ORL,synthetic,fr
+j'ai des difficultés à entendre la télévision je dois monter le son,ORL,synthetic,fr
+j'ai une douleur à l'oreille qui irradie vers la mâchoire,ORL,synthetic,fr
+mon nez saigne tous les matins depuis plusieurs semaines,ORL,synthetic,fr
+j'ai une gorge très rouge et une forte fièvre,ORL,synthetic,fr
+j'ai une sensation d'oreille bouchée depuis deux jours,ORL,synthetic,fr
+j'ai un écoulement de l'oreille avec une mauvaise odeur,ORL,synthetic,fr
+je souffre d'une laryngite aiguë et ne peux plus parler,ORL,synthetic,fr
+j'ai des polypes nasaux qui bloquent ma respiration,ORL,synthetic,fr
+j'ai des douleurs à la déglutition depuis une semaine,ORL,synthetic,fr
+j'ai des épisodes de vertige très violents avec nausées,ORL,synthetic,fr
+j'ai une amygdale très gonflée d'un seul côté,ORL,synthetic,fr
+j'ai un sifflement dans l'oreille gauche depuis ce matin,ORL,synthetic,fr
+j'ai une pharyngite chronique avec irritation permanente,ORL,synthetic,fr
+j'ai des difficultés à respirer par le nez la nuit,ORL,synthetic,fr
+j'ai une sensation de plénitude dans l'oreille avec perte auditive,ORL,synthetic,fr
+j'ai mal au fond de la gorge et une fièvre à 39,ORL,synthetic,fr
+j'ai des croûtes dans le nez avec saignements,ORL,synthetic,fr
+j'ai une voix très enrouée depuis deux semaines,ORL,synthetic,fr
+mes ganglions du cou sont gonflés et douloureux,ORL,synthetic,fr
+j'ai une otite externe très douloureuse,ORL,synthetic,fr
+j'ai une démangeaison profonde dans l'oreille,ORL,synthetic,fr
+j'ai du mal à avaler les solides depuis une semaine,ORL,synthetic,fr
+mon enfant souffre d'otites à répétition,ORL,synthetic,fr
+j'ai une douleur entre les deux yeux et du nez,ORL,synthetic,fr
+j'ai une perte totale de l'odorat et du goût,ORL,synthetic,fr
+je souffre de maladie de Ménière avec vertiges et bourdonnements,ORL,synthetic,fr
+j'ai un nodule sur la corde vocale,ORL,synthetic,fr
+j'ai des douleurs aux sinus avec pression au niveau du front,ORL,synthetic,fr
+j'ai une toux chronique avec irritation permanente de la gorge,ORL,synthetic,fr
+mon nez dévié m'empêche de respirer correctement,ORL,synthetic,fr
+أعاني من ألم في الحلق منذ عدة أيام وأجد صعوبة في البلع,ORL,synthetic,ar
+لديّ ألم شديد في الأذن اليمنى منذ أمس,ORL,synthetic,ar
+أعاني من انسداد الأنف منذ أسبوعين ولا أستطيع التنفس,ORL,synthetic,ar
+فقدت صوتي منذ ثلاثة أيام,ORL,synthetic,ar
+أسمع طنيناً مستمراً في أذنيّ لا يتوقف,ORL,synthetic,ar
+أعاني من نزيف أنفي متكرر بدون سبب واضح,ORL,synthetic,ar
+أعاني من ضعف تدريجي في السمع منذ عدة أشهر,ORL,synthetic,ar
+لديّ دوار شديد يستمر عدة دقائق,ORL,synthetic,ar
+أجد صعوبة في البلع مع إحساس بكتلة في الحلق,ORL,synthetic,ar
+طفلي يعاني من ألم في الأذن مع ارتفاع في الحرارة,ORL,synthetic,ar
+لديّ صداع مع إفرازات أنفية صفراء مخضرة اللون,ORL,synthetic,ar
+أعاني من التهاب الجيوب الأنفية المزمن الذي يسبب آلاماً شديدة,ORL,synthetic,ar
+أعاني من شخير شديد يؤرق نومي,ORL,synthetic,ar
+لاحظت تورماً في جانب العنق يكبر تدريجياً,ORL,synthetic,ar
+أعاني من ألم في الفك والأذن في نفس الوقت,ORL,synthetic,ar
+أعاني من طنين في الأذن يمنعني من النوم,ORL,synthetic,ar
+لديّ التهاب في الحلق مع بقع بيضاء,ORL,synthetic,ar
+أنفي يسيل باستمرار مع عطس متكرر,ORL,synthetic,ar
+فقدت حاسة الشم تماماً منذ أسبوع,ORL,synthetic,ar
+لاحظت كتلة على جانب العنق منذ عدة أسابيع,ORL,synthetic,ar
+أجد صعوبة في سماع التلفاز وأرفع الصوت كثيراً,ORL,synthetic,ar
+لديّ ألم في الأذن ينتشر إلى الفك,ORL,synthetic,ar
+أنفي ينزف كل صباح منذ أسابيع,ORL,synthetic,ar
+حلقي أحمر جداً ولديّ حمى مرتفعة,ORL,synthetic,ar
+أشعر أن أذني مسدودة منذ يومين,ORL,synthetic,ar
+يخرج من أذني إفرازات ذات رائحة كريهة,ORL,synthetic,ar
+أعاني من التهاب الحنجرة الحاد ولا أستطيع الكلام,ORL,synthetic,ar
+لديّ زوائد أنفية تعيق تنفسي,ORL,synthetic,ar
+أعاني من آلام عند البلع منذ أسبوع,ORL,synthetic,ar
+أعاني من نوبات دوار عنيفة مع غثيان,ORL,synthetic,ar
+لواحدة من لوزتيّ تورم شديد من جانب واحد,ORL,synthetic,ar
+أعاني من طنين في الأذن اليسرى منذ الصباح,ORL,synthetic,ar
+أعاني من التهاب البلعوم المزمن مع تهيج دائم,ORL,synthetic,ar
+أجد صعوبة في التنفس من الأنف في الليل,ORL,synthetic,ar
+أشعر بامتلاء في الأذن مع ضعف في السمع,ORL,synthetic,ar
+أعاني من ألم شديد في الأذن وحمى عالية,ORL,synthetic,ar
+لديّ قروح في الأنف مع نزيف,ORL,synthetic,ar
+صوتي أجش منذ أسبوعين,ORL,synthetic,ar
+غدد عنقي متضخمة ومؤلمة,ORL,synthetic,ar
+أعاني من التهاب الأذن الخارجية المؤلم جداً,ORL,synthetic,ar
+i have a sore throat for several days and difficulty swallowing,ORL,synthetic,en
+i have intense pain in my right ear since yesterday,ORL,synthetic,en
+my nose has been blocked for two weeks and i cannot breathe,ORL,synthetic,en
+i lost my voice three days ago,ORL,synthetic,en
+i hear a constant ringing in my ears,ORL,synthetic,en
+i have frequent nosebleeds without any reason,ORL,synthetic,en
+i have progressive hearing loss over several months,ORL,synthetic,en
+i have intense dizziness that lasts several minutes,ORL,synthetic,en
+i have difficulty swallowing and a feeling of a lump in my throat,ORL,synthetic,en
+my child has ear pain and a fever,ORL,synthetic,en
+i have headaches with yellow-green nasal discharge,ORL,synthetic,en
+i suffer from chronic sinusitis that is very painful,ORL,synthetic,en
+i snore very loudly which disturbs my sleep,ORL,synthetic,en
+i have a swelling on the side of my neck that is growing,ORL,synthetic,en
+i have jaw and ear pain at the same time,ORL,synthetic,en
+i suffer from tinnitus that prevents me from sleeping,ORL,synthetic,en
+i have tonsillitis with white patches in my throat,ORL,synthetic,en
+my nose runs constantly and i sneeze frequently,ORL,synthetic,en
+i completely lost my sense of smell since a week,ORL,synthetic,en
+i have a lump on the side of my neck for several weeks,ORL,synthetic,en
+i have difficulty hearing the tv and keep raising the volume,ORL,synthetic,en
+i have ear pain radiating to my jaw,ORL,synthetic,en
+my nose bleeds every morning for several weeks,ORL,synthetic,en
+my throat is very red and i have a high fever,ORL,synthetic,en
+my ear feels blocked since two days ago,ORL,synthetic,en
+i have discharge from my ear with a bad smell,ORL,synthetic,en
+i suffer from acute laryngitis and cannot speak,ORL,synthetic,en
+i have nasal polyps blocking my breathing,ORL,synthetic,en
+i have pain when swallowing since a week,ORL,synthetic,en
+i have violent vertigo episodes with nausea,ORL,synthetic,en
+one tonsil is very swollen on one side only,ORL,synthetic,en
+i have ringing in my left ear since this morning,ORL,synthetic,en
+i suffer from chronic pharyngitis with permanent irritation,ORL,synthetic,en
+i have difficulty breathing through my nose at night,ORL,synthetic,en
+i feel fullness in my ear with hearing loss,ORL,synthetic,en
